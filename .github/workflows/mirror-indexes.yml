@@ -1,0 +1,43 @@
+name: Mirror F-Droid and IzzyOnDroid indexes
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-indexes
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync indexes
+        run: python scripts/mirror_indexes.py
+
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain fdroid izzy)" ]; then
+            git config user.name "lumen-index[bot]"
+            git config user.email "lumen-index@users.noreply.github.com"
+            git add fdroid izzy
+            git commit -F .mirror-commit-message
+            for attempt in 1 2 3 4; do
+              git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+              sleep $((attempt * 5))
+            done
+            exit 1
+          fi
