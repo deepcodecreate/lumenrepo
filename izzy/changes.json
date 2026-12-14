@@ -2,6 +2,187 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-14T02:36:22Z",
+   "timestamp": 1797196961000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 28
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.25.0",
+     "to": "12.26.0"
+    },
+    {
+     "id": "alt.foss.brunothg.tacl",
+     "name": "TACL",
+     "from": "0.2.0",
+     "to": "0.3.0"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.1.0",
+     "to": "2.2.2"
+    },
+    {
+     "id": "com.afaneca.myfin",
+     "name": "MyFin",
+     "from": "3.1.0",
+     "to": "3.2.0"
+    },
+    {
+     "id": "com.bnyro.translate",
+     "name": "Translate You",
+     "from": "20.0",
+     "to": "21.0"
+    },
+    {
+     "id": "com.deliacheminot.mona",
+     "name": "Mona - HRT journal",
+     "from": "1.27.0",
+     "to": "1.28.0"
+    },
+    {
+     "id": "com.googol.android.apps.oneplayer",
+     "name": "One Player",
+     "from": "1.8.0-foss",
+     "to": "1.9.0-foss"
+    },
+    {
+     "id": "com.kunzisoft.keepass.free",
+     "name": "KeePassDX Free - FOSS Password Safe",
+     "from": "4.6.1",
+     "to": "4.6.2"
+    },
+    {
+     "id": "com.kunzisoft.keepass.libre",
+     "name": "KeePassDX Libre - FOSS Password Safe",
+     "from": "4.6.1",
+     "to": "4.6.2"
+    },
+    {
+     "id": "com.kwasow.musekit",
+     "name": "Musekit",
+     "from": "3.1.0",
+     "to": "3.1.1"
+    },
+    {
+     "id": "com.leanbitlab.ltvL",
+     "name": "LTvLauncher",
+     "from": "2026.12.12",
+     "to": "2026.12.13"
+    },
+    {
+     "id": "com.nerdoftheherd.tasker.rsync",
+     "name": "Rsync for Tasker",
+     "from": "0.22",
+     "to": "0.23"
+    },
+    {
+     "id": "com.omaawr.tuisku",
+     "name": "Tuisku",
+     "from": "1.4.2",
+     "to": "1.4.3"
+    },
+    {
+     "id": "com.perol.pixez",
+     "name": "PixEz",
+     "from": "0.9.114 Simulacrum",
+     "to": "0.9.115 "
+    },
+    {
+     "id": "com.rbn.qtsettings",
+     "name": "QuickTile Settings",
+     "from": "1.5.1",
+     "to": "2.0.0"
+    },
+    {
+     "id": "com.rld.justlisten.android",
+     "name": "Just Listen",
+     "from": "2.1.0",
+     "to": "2.2.0"
+    },
+    {
+     "id": "com.schwegelbin.openbible",
+     "name": "OpenBible",
+     "from": "3.4.0",
+     "to": "3.5.0"
+    },
+    {
+     "id": "com.shub39.dharmik.online",
+     "name": "Dharmik: Bhagavad Gita Reader",
+     "from": "4.3.1",
+     "to": "4.4.0"
+    },
+    {
+     "id": "com.sidhant.wallet",
+     "name": "Wallet: Offline Card Manager",
+     "from": "2.0.2",
+     "to": "2.0.3"
+    },
+    {
+     "id": "com.watea.radio_upnp",
+     "name": "RadioUpnp",
+     "from": "3.02.038",
+     "to": "3.02.039"
+    },
+    {
+     "id": "de.benibela.videlibri",
+     "name": "Library App VideLibri",
+     "from": "2.960",
+     "to": "2.963"
+    },
+    {
+     "id": "dev.bg.jetbird",
+     "name": "JetBird",
+     "from": "1.10.0",
+     "to": "1.10.1"
+    },
+    {
+     "id": "dev.djara.wafrn_rn",
+     "name": "WAFRN",
+     "from": "1.18.3",
+     "to": "1.18.4"
+    },
+    {
+     "id": "devs.org.calculator",
+     "name": "Calculator - Hide Files",
+     "from": "2.1.8",
+     "to": "2.1.9"
+    },
+    {
+     "id": "fr.netstat.locationindicatorwhitelist",
+     "name": "Indicators Whitelist",
+     "from": "1.1",
+     "to": "2.0"
+    },
+    {
+     "id": "org.wisso.newpipematerial",
+     "name": "WizeStream",
+     "from": "1.65.0",
+     "to": "1.66.0"
+    },
+    {
+     "id": "pan.alexander.tordnscrypt",
+     "name": "InviZible Pro **BETA**",
+     "from": "2.7.8",
+     "to": "2.7.9"
+    },
+    {
+     "id": "tech.dongdongbh.mindwtr",
+     "name": "Mindwtr - GTD Task Manager",
+     "from": "1.3.9",
+     "to": "1.4.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-13T11:25:17Z",
    "initial": true,
    "counts": {

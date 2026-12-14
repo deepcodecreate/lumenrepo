@@ -1,9 +1,9 @@
 {
  "source": "IzzyOnDroid",
- "sourceTimestamp": 1797101400000,
- "sourceSha256": "438ea39b8c8e9f33cea9375edcae4c7f36e818b996ce039e41b296fe7d16b3a1",
+ "sourceTimestamp": 1797196961000,
+ "sourceSha256": "de38d30df088e249e6ad0de81378c915c7e7ed195b8dadbab91703a4224af4f3",
  "packages": 1405,
- "sha256": "e0862096d0a2e4a42a2a0ac99e593e9548911d8b48f5412e46b3a555e50df9dd",
- "size": 5421413,
- "updated": "2026-12-13T11:25:17Z"
+ "sha256": "5164ac506178c47acb09c821270d6083cd2bff30894750a8142d6e3cd09521f1",
+ "size": 5425278,
+ "updated": "2026-12-14T02:36:22Z"
 }

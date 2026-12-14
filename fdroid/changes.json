@@ -2,6 +2,765 @@
  "source": "F-Droid",
  "entries": [
   {
+   "time": "2026-12-14T02:36:19Z",
+   "timestamp": 1797187083672,
+   "counts": {
+    "added": 29,
+    "removed": 0,
+    "updated": 296
+   },
+   "added": [
+    {
+     "id": "ca.mattmccormick.phone_sense",
+     "name": "Phone Sense",
+     "version": "0.1.2"
+    },
+    {
+     "id": "com.bartixxx.parked",
+     "name": "Parked",
+     "version": "1.6.2"
+    },
+    {
+     "id": "com.bl4ckswordsman.nightjar",
+     "name": "Nightjar",
+     "version": "0.0.9"
+    },
+    {
+     "id": "com.cunibongames.recipath",
+     "name": "ReciPath",
+     "version": "1.13.4"
+    },
+    {
+     "id": "com.emilioaugust.copypus",
+     "name": "Copypus",
+     "version": "1.7.1"
+    },
+    {
+     "id": "com.javimetallab.deadmanshot",
+     "name": "DeadManShot",
+     "version": "0.9.6"
+    },
+    {
+     "id": "com.jsearra.scramblednet",
+     "name": "Scrambled Net",
+     "version": "1.3.2"
+    },
+    {
+     "id": "com.legbehindneck.wudict",
+     "name": "wuDict: Offline MDX Dictionary",
+     "version": "3.7.12"
+    },
+    {
+     "id": "com.naqbu.app",
+     "name": "Naqbu",
+     "version": "0.1.530"
+    },
+    {
+     "id": "com.neddy.nnotes",
+     "name": "Sponka",
+     "version": "1.19.11"
+    },
+    {
+     "id": "com.nekospeak.tts",
+     "name": "NekoSpeak",
+     "version": "1.5.9"
+    },
+    {
+     "id": "com.oneimpossiblethingatatime.minimalprimitives",
+     "name": "Minimal Primitives",
+     "version": "0.5.23"
+    },
+    {
+     "id": "com.pleaseinconvenienceme.pim",
+     "name": "PIM — Please Inconvenience Me",
+     "version": "1.8.6"
+    },
+    {
+     "id": "com.plhery.peekdeliverytracker",
+     "name": "Peek",
+     "version": "1.1.37"
+    },
+    {
+     "id": "com.sidhant.colorstack",
+     "name": "Color Stack: Logic Block Sort",
+     "version": "1.0.0"
+    },
+    {
+     "id": "com.sidhant.goose",
+     "name": "Goose: Tap & Fly Arcade",
+     "version": "1.0.0"
+    },
+    {
+     "id": "com.tempestian.mewori",
+     "name": "Mewori",
+     "version": "0.5.5"
+    },
+    {
+     "id": "dev.barakah.app",
+     "name": "Barakah",
+     "version": "1.1.7"
+    },
+    {
+     "id": "dev.engender.app",
+     "name": "engender: transition journal",
+     "version": "1.3.4"
+    },
+    {
+     "id": "dev.gaferneira.notificapp",
+     "name": "Notificapp",
+     "version": "1.1.0"
+    },
+    {
+     "id": "dev.localtype.keyboard.fdroid",
+     "name": "LocalType",
+     "version": "0.5.72"
+    },
+    {
+     "id": "fr.ibdjournal.app",
+     "name": "IBD Journal",
+     "version": "1.17"
+    },
+    {
+     "id": "in.caffeinelabs.cassettecat",
+     "name": "CassetteCat",
+     "version": "1.11.0"
+    },
+    {
+     "id": "ink.papercraft.app",
+     "name": "PaperCraft",
+     "version": "0.10.0"
+    },
+    {
+     "id": "io.github.kotchwane.arkitekturo",
+     "name": "Arkitekturo – Viollet-le-Duc",
+     "version": "0.1"
+    },
+    {
+     "id": "me.shirobyte42.glosso",
+     "name": "Glosso",
+     "version": "2.5.12"
+    },
+    {
+     "id": "org.toolforge.como",
+     "name": "Como",
+     "version": "3.0.1"
+    },
+    {
+     "id": "sh.unlimi.x2vx",
+     "name": "x2vx: Social media link converter",
+     "version": "1.2.2"
+    },
+    {
+     "id": "vibro.navigator.foss",
+     "name": "ViBRo Navigator",
+     "version": "1.0.2"
+    }
+   ],
+   "removed": [],
+   "updated": [
+    {
+     "id": "ai.privatebydesign.albi",
+     "name": "Albi",
+     "from": "1.8.1",
+     "to": "1.9.0"
+    },
+    {
+     "id": "app.bitbag",
+     "name": "Bag: Bitcoin Portfolio Monitor",
+     "from": "2.2.0",
+     "to": "2.2.1"
+    },
+    {
+     "id": "app.buddy.assistant",
+     "name": "Buddy",
+     "from": "2.7.1",
+     "to": "2.8.0"
+    },
+    {
+     "id": "app.flicky",
+     "name": "Flicky",
+     "from": "4.6.4",
+     "to": "4.6.6"
+    },
+    {
+     "id": "app.hexodus.ios",
+     "name": "Hexsweeper",
+     "from": "1.0.21",
+     "to": "1.0.22"
+    },
+    {
+     "id": "app.keyholm",
+     "name": "Keyholm",
+     "from": "0.2.4",
+     "to": "0.2.5"
+    },
+    {
+     "id": "app.marmalade.tts",
+     "name": "Marmalade TTS",
+     "from": "1.3.4",
+     "to": "2.0.0"
+    },
+    {
+     "id": "app.omnitext",
+     "name": "Omnitext",
+     "from": "2.11",
+     "to": "2.12"
+    },
+    {
+     "id": "app.passwordstore.pando85",
+     "name": "Password Store (Passkey Edition)",
+     "from": "1.28.1",
+     "to": "1.29.0"
+    },
+    {
+     "id": "app.scratchpad.launcher",
+     "name": "Scratchpad Launcher",
+     "from": "2026.11.0",
+     "to": "2026.12.0"
+    },
+    {
+     "id": "app.scrubby.scrubby",
+     "name": "Scrubby: Robot Vacuum",
+     "from": "1.0.34",
+     "to": "1.0.35"
+    },
+    {
+     "id": "app.sinceus",
+     "name": "Since Us",
+     "from": "3.8.0",
+     "to": "3.9.1"
+    },
+    {
+     "id": "app.sterna",
+     "name": "Sterna Mail",
+     "from": "1.6.9",
+     "to": "1.6.10"
+    },
+    {
+     "id": "ar.kevinroberts.nicotind",
+     "name": "NicotinD",
+     "from": "0.8.142",
+     "to": "0.8.147"
+    },
+    {
+     "id": "ar.kevinroberts.nicotind.tv",
+     "name": "NicotinD TV",
+     "from": "0.8.142",
+     "to": "0.8.147"
+    },
+    {
+     "id": "at.macrobandit.app",
+     "name": "MacroBandit",
+     "from": "3.1.0",
+     "to": "3.1.1"
+    },
+    {
+     "id": "at.tomtasche.reader",
+     "name": "OpenDocument Reader",
+     "from": "4.26.0",
+     "to": "4.27.0"
+    },
+    {
+     "id": "biz.binarysolutions.healthybatterycharging",
+     "name": "Healthy Battery Charging",
+     "from": "2.1.3",
+     "to": "2.2"
+    },
+    {
+     "id": "bombvault.halleluja.design",
+     "name": "BombVault",
+     "from": "10.7.15",
+     "to": "10.8.0"
+    },
+    {
+     "id": "br.yoofree.app",
+     "name": "YooFree",
+     "from": "1.0.19",
+     "to": "1.0.20"
+    },
+    {
+     "id": "camp.werewolf.infraarcana",
+     "name": "Infra Arcana",
+     "from": "23.0.0.10",
+     "to": "24.0.0.2"
+    },
+    {
+     "id": "cash.p.terminal",
+     "name": "P.CASH Crypto Wallet",
+     "from": "2.0.265",
+     "to": "2.1.266"
+    },
+    {
+     "id": "cc.fishese.divelog",
+     "name": "DiveFrame - Scuba Dive Logging App",
+     "from": "1.0.31",
+     "to": "1.0.32"
+    },
+    {
+     "id": "chat.simplex.app",
+     "name": "SimpleX Chat",
+     "from": "7.1.6",
+     "to": "7.1.7"
+    },
+    {
+     "id": "chromahub.rhythm.app",
+     "name": "Rhythm",
+     "from": "5.6.506.1360-fdroid",
+     "to": "5.7.521.1434-fdroid"
+    },
+    {
+     "id": "co.rorystandley.rune",
+     "name": "Rune",
+     "from": "0.5.7",
+     "to": "0.5.8"
+    },
+    {
+     "id": "com.StudyDesk.app",
+     "name": "StudyDesk",
+     "from": "1.22.0",
+     "to": "1.23.0"
+    },
+    {
+     "id": "com.acutis.firewall",
+     "name": "Acutis: Parental Control",
+     "from": "1.0.13",
+     "to": "1.0.14"
+    },
+    {
+     "id": "com.aeidolon.vaultexplorer",
+     "name": "Vault Explorer",
+     "from": "1.72.0",
+     "to": "1.74.0"
+    },
+    {
+     "id": "com.agepony.app",
+     "name": "AgePony: Encrypt & Sign",
+     "from": "5.2.1",
+     "to": "5.3.0"
+    },
+    {
+     "id": "com.aipos.aipospm",
+     "name": "AIPOS Password Manager",
+     "from": "1.7.0-beta.6",
+     "to": "1.7.0-rc.1"
+    },
+    {
+     "id": "com.akylas.enforcedoze",
+     "name": "EnforceDoze",
+     "from": "1.10.2",
+     "to": "1.10.3"
+    },
+    {
+     "id": "com.alexcantini.blockstv",
+     "name": "BlocksTV",
+     "from": "0.9.2",
+     "to": "0.9.3"
+    },
+    {
+     "id": "com.android.keepass",
+     "name": "KeePassDroid",
+     "from": "2.8",
+     "to": "2.8.1"
+    },
+    {
+     "id": "com.anindra.messages",
+     "name": "Messages",
+     "from": "1.0.34",
+     "to": "1.0.36"
+    },
+    {
+     "id": "com.anisync.android",
+     "name": "AniSync",
+     "from": "3.4.0",
+     "to": "3.5.0"
+    },
+    {
+     "id": "com.antivocale.app",
+     "name": "Anti-Vocale",
+     "from": "1.17.1",
+     "to": "1.18.2"
+    },
+    {
+     "id": "com.appaparilla.manholer",
+     "name": "Manholer",
+     "from": "2026-11-08-dce858b0a0",
+     "to": "2026-12-08-04a7d59de2"
+    },
+    {
+     "id": "com.appmindlab.nano",
+     "name": "neutriNote CE",
+     "from": "4.6.9",
+     "to": "4.7.0"
+    },
+    {
+     "id": "com.atharok.barcodescanner",
+     "name": "Barcode Scanner",
+     "from": "1.26.3",
+     "to": "1.27.0"
+    },
+    {
+     "id": "com.avstaim.listai",
+     "name": "Turn the Page",
+     "from": "1.9.0",
+     "to": "1.10.0"
+    },
+    {
+     "id": "com.beatbridge",
+     "name": "BeatBridge: Bluetooth Music",
+     "from": "1.0.87",
+     "to": "1.0.88"
+    },
+    {
+     "id": "com.beemasfincon.cyclicalarms",
+     "name": "Cyclic Alarms",
+     "from": "2.0",
+     "to": "2.3"
+    },
+    {
+     "id": "com.berdik.letmedowngrade",
+     "name": "Let Me Downgrade",
+     "from": "1.1.1",
+     "to": "1.1.2"
+    },
+    {
+     "id": "com.bivouac.app",
+     "name": "Bivouac",
+     "from": "2.7.2",
+     "to": "2.8.0"
+    },
+    {
+     "id": "com.blockdrop.game",
+     "name": "BlockDrop: Block Puzzle",
+     "from": "1.0.80",
+     "to": "1.0.82"
+    },
+    {
+     "id": "com.borodutch.meshplus",
+     "name": "Mesh+ for Meshtastic",
+     "from": "0.8.7",
+     "to": "0.8.13"
+    },
+    {
+     "id": "com.bosun.app",
+     "name": "Bosun",
+     "from": "0.8.8",
+     "to": "0.9.0"
+    },
+    {
+     "id": "com.braniik.slate",
+     "name": "Slate",
+     "from": "1.3",
+     "to": "1.3.1"
+    },
+    {
+     "id": "com.bringyour.network",
+     "name": "URnetwork",
+     "from": "2026.12.3",
+     "to": "2026.12.8"
+    },
+    {
+     "id": "com.brokenpip3.gymbro",
+     "name": "Gymbro",
+     "from": "0.5.3",
+     "to": "0.5.4"
+    },
+    {
+     "id": "com.bupkis.tirailleur",
+     "name": "Tirailleur",
+     "from": "1.0.0",
+     "to": "1.1.0"
+    },
+    {
+     "id": "com.carriez.flutter_hbb",
+     "name": "RustDesk",
+     "from": "1.5.4",
+     "to": "1.5.5"
+    },
+    {
+     "id": "com.chiller3.basicsync",
+     "name": "BasicSync",
+     "from": "3.30",
+     "to": "3.32"
+    },
+    {
+     "id": "com.chiller3.rsaf",
+     "name": "RSAF",
+     "from": "4.19",
+     "to": "4.22"
+    },
+    {
+     "id": "com.chmouel.liseur",
+     "name": "Liseur",
+     "from": "0.36.0",
+     "to": "0.37.0"
+    },
+    {
+     "id": "com.codesail.market_monk",
+     "name": "MarketMonk: Stock Tracker",
+     "from": "2.0.4",
+     "to": "2.0.5"
+    },
+    {
+     "id": "com.conanizer.pockettracker",
+     "name": "PocketTracker",
+     "from": "0.9.9.4",
+     "to": "0.9.9.5"
+    },
+    {
+     "id": "com.craxiom.networksurvey",
+     "name": "Network Survey",
+     "from": "2.1",
+     "to": "2.1"
+    },
+    {
+     "id": "com.daemon.ssh",
+     "name": "SshDaemon",
+     "from": "2.1.48",
+     "to": "2.1.50"
+    },
+    {
+     "id": "com.darkrockstudios.apps.hammer.android",
+     "name": "Hammer",
+     "from": "3.12.2",
+     "to": "4.0.3"
+    },
+    {
+     "id": "com.dede.android_eggs",
+     "name": "Easter Eggs",
+     "from": "5.7.0",
+     "to": "5.8.0"
+    },
+    {
+     "id": "com.deehem.gpawhiz",
+     "name": "GPA Whiz",
+     "from": "1.2.1",
+     "to": "1.2.2"
+    },
+    {
+     "id": "com.denser.june",
+     "name": "June: Expressive Journal",
+     "from": "2.2.2",
+     "to": "2.3.0"
+    },
+    {
+     "id": "com.dessalines.thumbkey",
+     "name": "Thumb-Key",
+     "from": "6.0.0",
+     "to": "6.1.0"
+    },
+    {
+     "id": "com.dnfapps.arrmatey",
+     "name": "ArrMatey",
+     "from": "1.2.2",
+     "to": "1.2.3"
+    },
+    {
+     "id": "com.droidrops.app",
+     "name": "Droidrops",
+     "from": "2.2.52",
+     "to": "2.2.54"
+    },
+    {
+     "id": "com.dtgibson.snowraven",
+     "name": "SnowRaven",
+     "from": "1.0.83",
+     "to": "1.0.84"
+    },
+    {
+     "id": "com.enclavd.app",
+     "name": "Enclavd",
+     "from": "2.3.7",
+     "to": "2.5.0"
+    },
+    {
+     "id": "com.example.research",
+     "name": "ReSearch",
+     "from": "1.11.0",
+     "to": "1.11.1"
+    },
+    {
+     "id": "com.exner.tools.immichuploader",
+     "name": "Immich Uploader",
+     "from": "3.2.1",
+     "to": "3.3.1"
+    },
+    {
+     "id": "com.fauxx.full",
+     "name": "Fauxx - Privacy Through Deception",
+     "from": "0.9.3",
+     "to": "0.10.0"
+    },
+    {
+     "id": "com.ferlagod.rocinante",
+     "name": "Rocinante",
+     "from": "1.4.3",
+     "to": "1.4.4"
+    },
+    {
+     "id": "com.fm619.paperphoneplus",
+     "name": "PaperPhonePlus",
+     "from": "2.6.8",
+     "to": "2.7.4"
+    },
+    {
+     "id": "com.fpf.smartscan",
+     "name": "SmartScan",
+     "from": "2.0.1",
+     "to": "2.0.2"
+    },
+    {
+     "id": "com.freetime.ssmpc",
+     "name": "SuperSMP Companion",
+     "from": "2.0.1",
+     "to": "2.0.2"
+    },
+    {
+     "id": "com.galaxyrio.sudokusolver",
+     "name": "Sudoku You",
+     "from": "3.0.2",
+     "to": "3.1.0"
+    },
+    {
+     "id": "com.geauxweather.app",
+     "name": "GeauxWeather",
+     "from": "1.0.16",
+     "to": "1.0.21"
+    },
+    {
+     "id": "com.gemwallet.android",
+     "name": "Gem Wallet: Bitcoin, USDT, BNB",
+     "from": "2.114.106",
+     "to": "2.114.108"
+    },
+    {
+     "id": "com.git.amarradi.leafpad",
+     "name": "Leafpad",
+     "from": "1.25",
+     "to": "1.26"
+    },
+    {
+     "id": "com.github.autodiag2.elm327emu",
+     "name": "ELM327 Emulator",
+     "from": "31",
+     "to": "33"
+    },
+    {
+     "id": "com.github.catfriend1.syncthingfork",
+     "name": "Syncthing-Fork",
+     "from": "2.1.7.1",
+     "to": "2.2.0.0"
+    },
+    {
+     "id": "com.github.digitallyrefined.androidipcamera",
+     "name": "Android IP Camera",
+     "from": "0.22.0",
+     "to": "0.23.0"
+    },
+    {
+     "id": "com.github.dyhkwong.sagernet",
+     "name": "Exclave",
+     "from": "0.17.73",
+     "to": "0.17.81"
+    },
+    {
+     "id": "com.github.premnirmal.tickerwidget",
+     "name": "Today Stocks",
+     "from": "4.1.009",
+     "to": "4.1.010"
+    },
+    {
+     "id": "com.github.trivialloop.scorehub",
+     "name": "ScoreHub - Game Score Tracker",
+     "from": "1.20.0",
+     "to": "1.21.0"
+    },
+    {
+     "id": "com.gwitko.conduit",
+     "name": "Conduit",
+     "from": "1.4.14-full",
+     "to": "1.5.2-full"
+    },
+    {
+     "id": "com.hatsyrei.maidnative",
+     "name": "Maid Native",
+     "from": "1.12.1",
+     "to": "1.13.0"
+    },
+    {
+     "id": "com.hermesagent.hermes_android",
+     "name": "Ares - formerly Hermes Android",
+     "from": "5.0.6",
+     "to": "5.2.3"
+    },
+    {
+     "id": "com.hfut.schedule",
+     "name": "HFUT-Schedule",
+     "from": "4.22",
+     "to": "4.22.1"
+    },
+    {
+     "id": "com.hmdm.launcher",
+     "name": "Headwind MDM Agent",
+     "from": "6.40",
+     "to": "6.42"
+    },
+    {
+     "id": "com.hugo.theuniversedecides",
+     "name": "The Universe Decides",
+     "from": "2.13.2",
+     "to": "2.14.1"
+    },
+    {
+     "id": "com.invoiceninja.admin",
+     "name": "Invoice Ninja",
+     "from": "5.1.40",
+     "to": "5.1.43"
+    },
+    {
+     "id": "com.javimetallab.morselightcrypt",
+     "name": "MorseLightCrypt",
+     "from": "1.2.0",
+     "to": "1.2.1"
+    },
+    {
+     "id": "com.javimetallab.papercript",
+     "name": "PaperCript",
+     "from": "1.4",
+     "to": "1.5.1"
+    },
+    {
+     "id": "com.jemcik.jemrec",
+     "name": "JemRec",
+     "from": "1.15",
+     "to": "1.16.1"
+    },
+    {
+     "id": "com.joebywan.daybook",
+     "name": "Daybook Puzzles: Daily Sudoku",
+     "from": "1.53.409",
+     "to": "1.55.417"
+    },
+    {
+     "id": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
+     "name": "Sumire Japanese Keyboard Lite F-Droid",
+     "from": "1.7.175-lite-fdroid",
+     "to": "1.7.179-lite-fdroid"
+    },
+    {
+     "id": "com.keithvassallo.ncmediaprovider",
+     "name": "NC Media Provider",
+     "from": "0.1.1",
+     "to": "0.1.2"
+    },
+    {
+     "id": "com.kinetica.keyboard",
+     "name": "Kinetica",
+     "from": "3.2.0",
+     "to": "3.3.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-13T11:25:13Z",
    "initial": true,
    "counts": {
