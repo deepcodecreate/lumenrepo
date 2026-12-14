@@ -17,6 +17,7 @@ DEFAULT_SOURCES = [
 LOCALES = ["en-US", "en", "fa", "fa-IR"]
 SCREENSHOT_TYPES = ["phone", "sevenInch", "tenInch"]
 MAX_VERSIONS = 8
+LITE_VERSIONS = 4
 MAX_SCREENSHOTS = 6
 MAX_PERMISSIONS = 60
 MAX_RUNS = 150
@@ -232,6 +233,34 @@ def trim_package(package, base, package_id, package_url):
     return {"metadata": out, "versions": versions}
 
 
+def trim_lite(package):
+    metadata = package.get("metadata") or {}
+    out = {}
+    for key in ("added", "lastUpdated", "name", "summary", "icon", "categories", "license", "sourceCode", "webSite", "authorName", "antiFeatures"):
+        if key in metadata:
+            out[key] = metadata[key]
+    versions = {}
+    ordered = sorted((package.get("versions") or {}).items(), key=lambda item: item[1]["manifest"]["versionCode"], reverse=True)
+    chosen = ordered[:LITE_VERSIONS]
+    if chosen and all(item[1].get("releaseChannels") for item in chosen):
+        for item in ordered[LITE_VERSIONS:]:
+            if not item[1].get("releaseChannels"):
+                chosen.append(item)
+                break
+    for key, version in chosen:
+        manifest = version["manifest"]
+        lite_manifest = {"versionName": manifest.get("versionName"), "versionCode": manifest["versionCode"]}
+        for field in ("nativecode", "signer"):
+            if field in manifest:
+                lite_manifest[field] = manifest[field]
+        entry = {"file": version["file"], "manifest": lite_manifest}
+        for field in ("antiFeatures", "releaseChannels"):
+            if field in version:
+                entry[field] = version[field]
+        versions[key] = entry
+    return {"metadata": out, "versions": versions}
+
+
 def trim_repo(repo, source, base, timestamp):
     out = {"name": source["name"], "address": base, "timestamp": timestamp}
     categories = {}
@@ -318,6 +347,7 @@ def sync(source, messages):
     directory = source["dir"]
     os.makedirs(directory, exist_ok=True)
     index_path = os.path.join(directory, "index-v2.json")
+    lite_path = os.path.join(directory, "index-lite-v2.json")
     state_path = os.path.join(directory, "state.json")
     changes_path = os.path.join(directory, "changes.json")
     state = read_json(state_path, {})
@@ -327,7 +357,7 @@ def sync(source, messages):
     expected = index_info.get("sha256")
     index_name = index_info.get("name") or "/index-v2.json"
     timestamp = entry.get("timestamp", 0)
-    if expected and state.get("sourceSha256") == expected and os.path.exists(index_path):
+    if expected and state.get("sourceSha256") == expected and os.path.exists(index_path) and os.path.exists(lite_path):
         log("%s: unchanged" % source["name"])
         return False
 
@@ -358,6 +388,7 @@ def sync(source, messages):
     first_run = not old_packages
 
     output_hash, output_size = write_index(index_path, repo, packages)
+    lite_hash, lite_size = write_index(lite_path, repo, {pid: trim_lite(package) for pid, package in packages.items()})
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     changes = read_json(changes_path, {"source": source["name"], "entries": []})
@@ -385,6 +416,7 @@ def sync(source, messages):
         "packages": len(packages),
         "sha256": output_hash,
         "size": output_size,
+        "lite": {"name": "index-lite-v2.json", "sha256": lite_hash, "size": lite_size},
         "updated": now,
     }
     with open(state_path, "w", encoding="utf-8", newline="\n") as handle:
