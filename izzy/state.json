@@ -3,7 +3,12 @@
  "sourceTimestamp": 1797196961000,
  "sourceSha256": "de38d30df088e249e6ad0de81378c915c7e7ed195b8dadbab91703a4224af4f3",
  "packages": 1405,
- "sha256": "5164ac506178c47acb09c821270d6083cd2bff30894750a8142d6e3cd09521f1",
+ "sha256": "286e5aff421fbb032f677dd390fec6b984d1dfc2d92701cba6d0913956c2248d",
  "size": 5425278,
- "updated": "2026-12-14T02:36:22Z"
+ "lite": {
+  "name": "index-lite-v2.json",
+  "sha256": "bee30427323acd0411b5997ecc0a2be72056c54207dd0131c3e256b6e1bb0884",
+  "size": 1878087
+ },
+ "updated": "2026-12-14T17:59:11Z"
 }
