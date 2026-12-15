@@ -2,6 +2,115 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-15T13:46:54Z",
+   "timestamp": 1797274235000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 16
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.26.0",
+     "to": "12.26.1"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.2.2",
+     "to": "2.2.4"
+    },
+    {
+     "id": "com.akylas.enforcedoze",
+     "name": "EnforceDoze",
+     "from": "1.10.3",
+     "to": "1.10.4"
+    },
+    {
+     "id": "com.android.gpstest.osmdroid",
+     "name": "GPSTest",
+     "from": "3.10.6",
+     "to": "3.11.0"
+    },
+    {
+     "id": "com.devbaltasarq.nadamillas",
+     "name": "NadaMillas",
+     "from": "1.4.1.20260711",
+     "to": "1.4.2.20261214"
+    },
+    {
+     "id": "com.ericlowry.dnstoggle",
+     "name": "DNS Toggle",
+     "from": "3.2.2",
+     "to": "3.2.3"
+    },
+    {
+     "id": "com.rld.justlisten.android",
+     "name": "Just Listen",
+     "from": "2.2.0",
+     "to": "2.2.1"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "335.0",
+     "to": "336.0"
+    },
+    {
+     "id": "com.wardellbagby.lyricistant",
+     "name": "Lyricistant",
+     "from": "3.4.7",
+     "to": "3.5.0"
+    },
+    {
+     "id": "dev.sasikanth.rss.reader",
+     "name": "Twine",
+     "from": "v3.13.0-FOSS",
+     "to": "v3.14.0-FOSS"
+    },
+    {
+     "id": "eu.hxreborn.phdp",
+     "name": "Punch-hole Download Progress",
+     "from": "2.11.0",
+     "to": "2.12.0"
+    },
+    {
+     "id": "in.sunilpaulmathew.ashell",
+     "name": "aShell",
+     "from": "v0.32",
+     "to": "v0.33"
+    },
+    {
+     "id": "io.github.friesi23.mhabit",
+     "name": "Table Habit",
+     "from": "1.27.25",
+     "to": "1.27.27"
+    },
+    {
+     "id": "org.courville.nova",
+     "name": "Nova Video Player",
+     "from": "6.6.13-20261212.1557",
+     "to": "6.6.14-20261213.1934"
+    },
+    {
+     "id": "org.wisso.newpipematerial",
+     "name": "WizeStream",
+     "from": "1.66.0",
+     "to": "1.66.1"
+    },
+    {
+     "id": "uk.nktnet.webviewkiosk",
+     "name": "Webview Kiosk",
+     "from": "0.26.29",
+     "to": "0.26.30"
+    }
+   ]
+  },
+  {
    "time": "2026-12-14T02:36:22Z",
    "timestamp": 1797196961000,
    "counts": {
