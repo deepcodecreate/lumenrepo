@@ -2,6 +2,151 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-16T06:48:46Z",
+   "timestamp": 1797360867000,
+   "counts": {
+    "added": 1,
+    "removed": 0,
+    "updated": 21
+   },
+   "added": [
+    {
+     "id": "com.particlesdevs.photoncamera.app",
+     "name": "PhotonCamera",
+     "version": "0.98"
+    }
+   ],
+   "removed": [],
+   "updated": [
+    {
+     "id": "ch.martinstoeckli.silentnotes",
+     "name": "SilentNotes",
+     "from": "8.8.7",
+     "to": "8.8.8"
+    },
+    {
+     "id": "com.akylas.weather",
+     "name": "OSS Weather",
+     "from": "4.03.0.198",
+     "to": "4.03.1.199"
+    },
+    {
+     "id": "com.etrisad.zenith",
+     "name": "Zenith",
+     "from": "1.6.6",
+     "to": "1.6.7"
+    },
+    {
+     "id": "com.fjun.hassalarm",
+     "name": "Hassalarm",
+     "from": "1.36",
+     "to": "1.41"
+    },
+    {
+     "id": "com.futsch1.medtimer",
+     "name": "MedTimer: Med & Pill Reminder",
+     "from": "1.26.8",
+     "to": "1.26.9"
+    },
+    {
+     "id": "com.gitlab.mudlej.MjPdfReader",
+     "name": "MJ PDF",
+     "from": "3.2.2",
+     "to": "3.2.3"
+    },
+    {
+     "id": "com.om1cael.hidroly",
+     "name": "Hidroly: Water Reminder",
+     "from": "2.3.0",
+     "to": "2.4.0"
+    },
+    {
+     "id": "com.omaawr.tuisku",
+     "name": "Tuisku",
+     "from": "1.4.3",
+     "to": "1.4.3-1"
+    },
+    {
+     "id": "com.open.simplesongfinder",
+     "name": "Simple Song Collector",
+     "from": "1.0.30",
+     "to": "1.0.31"
+    },
+    {
+     "id": "com.pyamsoft.tetherfi",
+     "name": "TetherFuseNet",
+     "from": "20261209-2",
+     "to": "20261214-1"
+    },
+    {
+     "id": "com.quranapp.android",
+     "name": "QuranApp",
+     "from": "2026.11.16.1",
+     "to": "2026.12.15.1"
+    },
+    {
+     "id": "com.richardluo.globalIconPack",
+     "name": "Global Icon Pack",
+     "from": "0.6.2",
+     "to": "0.6.3"
+    },
+    {
+     "id": "com.shuyu.gsygithub.gsygithubappflutter",
+     "name": "GSYGithubAppFlutter",
+     "from": "8.1.1",
+     "to": "8.2.1"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "336.0",
+     "to": "337.0"
+    },
+    {
+     "id": "com.w2sv.wifiwidget",
+     "name": "WiFi Widget",
+     "from": "1.9.0",
+     "to": "1.9.1"
+    },
+    {
+     "id": "com.wardellbagby.lyricistant",
+     "name": "Lyricistant",
+     "from": "3.5.0",
+     "to": "3.5.2"
+    },
+    {
+     "id": "dev.zwander.lemmyredirect",
+     "name": "Lemmy Redirect",
+     "from": "1.16.5",
+     "to": "1.16.6"
+    },
+    {
+     "id": "dev.zwander.mastodonredirect",
+     "name": "Mastodon Redirect",
+     "from": "1.16.5",
+     "to": "1.16.6"
+    },
+    {
+     "id": "dev.zwander.peertuberedirect",
+     "name": "PeerTube Redirect",
+     "from": "1.16.5",
+     "to": "1.16.6"
+    },
+    {
+     "id": "eu.hxreborn.phdp",
+     "name": "Punch-hole Download Progress",
+     "from": "2.12.0",
+     "to": "2.12.1"
+    },
+    {
+     "id": "us.materialio.app",
+     "name": "Materialious",
+     "from": "1.19.12",
+     "to": "1.19.13"
+    }
+   ]
+  },
+  {
    "time": "2026-12-15T13:46:54Z",
    "timestamp": 1797274235000,
    "counts": {
