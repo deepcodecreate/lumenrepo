@@ -2,6 +2,145 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-18T20:55:29Z",
+   "timestamp": 1797446954000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 21
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "at.bitfire.davdroid",
+     "name": "DAVx⁵",
+     "from": "4.5.22-ose",
+     "to": "4.5.23-ose"
+    },
+    {
+     "id": "com.dmouayad.my_quran",
+     "name": "My Quran - قرآني",
+     "from": "1.8.2",
+     "to": "1.9.0"
+    },
+    {
+     "id": "com.futsch1.medtimer",
+     "name": "MedTimer: Med & Pill Reminder",
+     "from": "1.26.9",
+     "to": "1.26.10"
+    },
+    {
+     "id": "com.git.itdolan31.crystalpad",
+     "name": "Crystalpad",
+     "from": "1.8.0",
+     "to": "1.9.0"
+    },
+    {
+     "id": "com.gokadzev.musify",
+     "name": "Musify",
+     "from": "10.8.1",
+     "to": "10.8.2"
+    },
+    {
+     "id": "com.richardluo.globalIconPack",
+     "name": "Global Icon Pack",
+     "from": "0.6.3",
+     "to": "0.6.5"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "337.0",
+     "to": "338.0"
+    },
+    {
+     "id": "com.sunilpaulmathew.snotz",
+     "name": "sNotz",
+     "from": "v0.35",
+     "to": "v0.36"
+    },
+    {
+     "id": "com.zaneschepke.wireguardautotunnel",
+     "name": "WG Tunnel",
+     "from": "5.13.0",
+     "to": "5.14.0"
+    },
+    {
+     "id": "de.michelinside.glucodatahandler",
+     "name": "GlucoDataHandler",
+     "from": "2.5",
+     "to": "2.5.1"
+    },
+    {
+     "id": "dev.dettmer.simplenotes",
+     "name": "Simple Notes Sync",
+     "from": "2.25.0",
+     "to": "2.26.0"
+    },
+    {
+     "id": "dev.robin.privacify",
+     "name": "Privacify",
+     "from": "2.8",
+     "to": "2.9"
+    },
+    {
+     "id": "io.github.sms2email.sms2email",
+     "name": "SMS2Email",
+     "from": "1.4.1",
+     "to": "1.4.2"
+    },
+    {
+     "id": "me.knighthat.kreate",
+     "name": "Kreate",
+     "from": "2.2.5-izzy",
+     "to": "2.3.0-izzy"
+    },
+    {
+     "id": "me.sankethbk.dairyapp",
+     "name": "DiaryVault: Private Journal",
+     "from": "2.4.0",
+     "to": "2.4.3"
+    },
+    {
+     "id": "org.breezyweather",
+     "name": "Breezy Weather",
+     "from": "6.2.2",
+     "to": "6.2.3"
+    },
+    {
+     "id": "org.courville.nova",
+     "name": "Nova Video Player",
+     "from": "6.6.14-20261213.1934",
+     "to": "6.6.15-20261216.1554"
+    },
+    {
+     "id": "org.privacyguides.verifiedapps",
+     "name": "Privacy Guides Verified Apps",
+     "from": "26.12.1",
+     "to": "26.12.2"
+    },
+    {
+     "id": "org.wisso.newpipematerial",
+     "name": "WizeStream",
+     "from": "1.66.1",
+     "to": "1.66.2"
+    },
+    {
+     "id": "uk.nktnet.webviewkiosk",
+     "name": "Webview Kiosk",
+     "from": "0.26.30",
+     "to": "0.26.31"
+    },
+    {
+     "id": "us.materialio.app",
+     "name": "Materialious",
+     "from": "1.19.13",
+     "to": "1.19.14"
+    }
+   ]
+  },
+  {
    "time": "2026-12-16T06:48:46Z",
    "timestamp": 1797360867000,
    "counts": {
