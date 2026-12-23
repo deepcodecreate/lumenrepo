@@ -1,14 +1,14 @@
 {
  "source": "F-Droid",
- "sourceTimestamp": 1797797630992,
- "sourceSha256": "2e29fa42ff2289f5c637581b6f7e1a86e9a1d31ce226375088c706b12184a4e6",
- "packages": 5150,
- "sha256": "40a764190f52b9d47e093b6def55d671a0529544bd6ed56cee2da03ee9ee27e4",
- "size": 23384611,
+ "sourceTimestamp": 1798048593533,
+ "sourceSha256": "6fb4a8ad167e4279d4aba41fb09e58db11fe513c77b00680b68f6d061a2032ff",
+ "packages": 5169,
+ "sha256": "54f5d6d8492efbcd60281611a16bc7b286fce1703d3333e6006fae194cac6d7d",
+ "size": 23540554,
  "lite": {
   "name": "index-lite-v2.json",
-  "sha256": "48cb572b9fd1fe3d65207d2b426c60c5bd914c8af2e23cf1bc3cc929e417c062",
-  "size": 8133148
+  "sha256": "737cbe6a50168518bb5b948b871e4d251ed161ef33fc2f2d12ff4e963f0a3f5f",
+  "size": 8169614
  },
- "updated": "2026-12-20T23:50:57Z"
+ "updated": "2026-12-23T20:59:54Z"
 }

@@ -2,6 +2,736 @@
  "source": "F-Droid",
  "entries": [
   {
+   "time": "2026-12-23T20:59:54Z",
+   "timestamp": 1798048593533,
+   "counts": {
+    "added": 21,
+    "removed": 2,
+    "updated": 327
+   },
+   "added": [
+    {
+     "id": "app.texto.sms",
+     "name": "Texto",
+     "version": "1.8.1"
+    },
+    {
+     "id": "com.deelabs.untisplus",
+     "name": "UntisPlus",
+     "version": "v1.6.1"
+    },
+    {
+     "id": "com.devparadise.nook",
+     "name": "Nook",
+     "version": "1.0.0"
+    },
+    {
+     "id": "com.geotagcamera.geotagginglocationonphoto",
+     "name": "GeoTag Camera",
+     "version": "1.4.5"
+    },
+    {
+     "id": "com.github.eylenburg.simpleymd",
+     "name": "Simple YMD",
+     "version": "1.0.1"
+    },
+    {
+     "id": "com.imgedt.app",
+     "name": "ImgEdt",
+     "version": "0.5.0"
+    },
+    {
+     "id": "com.mpx.player",
+     "name": "MPx Player",
+     "version": "2.8.23"
+    },
+    {
+     "id": "com.mudlej.mjgallery",
+     "name": "MJ Gallery",
+     "version": "1.1.1"
+    },
+    {
+     "id": "com.sidhant.chequeen",
+     "name": "Chequeen: Chess Logic Puzzle",
+     "version": "1.0.0"
+    },
+    {
+     "id": "com.sidhant.dailyword",
+     "name": "Daily Word",
+     "version": "1.0.1"
+    },
+    {
+     "id": "com.sidhant.monohop",
+     "name": "Monohop: Calm Slingshot Jump",
+     "version": "1.0.0"
+    },
+    {
+     "id": "com.squishey.stoolsentry",
+     "name": "Stool Sentry",
+     "version": "1.0.3"
+    },
+    {
+     "id": "com.superdavelab.countersink",
+     "name": "Countersink",
+     "version": "0.3.0"
+    },
+    {
+     "id": "com.webuntis.dashboard",
+     "name": "A*Untis",
+     "version": "0.8.0"
+    },
+    {
+     "id": "nl.pe1mew.zangbundel.app",
+     "name": "Zangbundel",
+     "version": "0.7.0"
+    },
+    {
+     "id": "no.navi.app",
+     "name": "Navi",
+     "version": "0.5.13-beta"
+    },
+    {
+     "id": "org.chromium.chrome.fdroid",
+     "name": "Chromium",
+     "version": "160.0.8195.60"
+    },
+    {
+     "id": "org.mensaplan.app",
+     "name": "Mensaplan",
+     "version": "1.0.8"
+    },
+    {
+     "id": "org.muslimtechnician.muajjin",
+     "name": "Muajjin",
+     "version": "2.7.5"
+    },
+    {
+     "id": "run.txtshr.txtshr",
+     "name": "txtshr",
+     "version": "1.0.4"
+    },
+    {
+     "id": "xyz.waozi.shovey",
+     "name": "Shovey",
+     "version": "0.6.180"
+    }
+   ],
+   "removed": [
+    {
+     "id": "org.eukalyptus.balance",
+     "name": "Balance",
+     "version": "1.0"
+    },
+    {
+     "id": "org.eukalyptus.liquidrechner",
+     "name": "eLiquid Calculator",
+     "version": "1.5"
+    }
+   ],
+   "updated": [
+    {
+     "id": "InfinityLoop1309.NewPipeEnhanced",
+     "name": "PipePipe",
+     "from": "5.6.2",
+     "to": "5.7.0"
+    },
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.27.0",
+     "to": "12.29.0"
+    },
+    {
+     "id": "app.alextran.immich",
+     "name": "Immich",
+     "from": "3.4.3",
+     "to": "4.0.0"
+    },
+    {
+     "id": "app.brix",
+     "name": "Brix",
+     "from": "0.2.1-beta",
+     "to": "0.2.2-beta"
+    },
+    {
+     "id": "app.chompass",
+     "name": "Chompass - Calorie Tracker",
+     "from": "6.5.1",
+     "to": "6.6.2"
+    },
+    {
+     "id": "app.fayaz.otgmaster",
+     "name": "OTG Master",
+     "from": "0.5.4",
+     "to": "0.5.5"
+    },
+    {
+     "id": "app.fedilab.nitterizeme",
+     "name": "UntrackMe",
+     "from": "2.2.0",
+     "to": "2.3.0"
+    },
+    {
+     "id": "app.fluffy",
+     "name": "Fluffy",
+     "from": "4.7.3",
+     "to": "4.7.4"
+    },
+    {
+     "id": "app.gridlink",
+     "name": "Gridlink Mail",
+     "from": "2.1.8",
+     "to": "2.1.13"
+    },
+    {
+     "id": "app.palimpsest",
+     "name": "Palimpsest",
+     "from": "0.5.0",
+     "to": "0.6.0"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.2.4",
+     "to": "2.2.5"
+    },
+    {
+     "id": "app.scrubby.scrubby",
+     "name": "Scrubby: Robot Vacuum",
+     "from": "1.0.35",
+     "to": "1.0.36"
+    },
+    {
+     "id": "app.sidecoin",
+     "name": "Sidecoin",
+     "from": "26.12.15",
+     "to": "26.12.18"
+    },
+    {
+     "id": "app.simple.inure",
+     "name": "Inure App Manager (Trial)",
+     "from": "build107.3.3",
+     "to": "build107.3.4"
+    },
+    {
+     "id": "app.sinceus",
+     "name": "Since Us",
+     "from": "3.10.1",
+     "to": "3.10.2"
+    },
+    {
+     "id": "app.smarttube.fdroid",
+     "name": "SmartTube F-Droid",
+     "from": "32.97",
+     "to": "32.99"
+    },
+    {
+     "id": "app.sterna",
+     "name": "Sterna Mail",
+     "from": "1.6.10",
+     "to": "1.6.11"
+    },
+    {
+     "id": "app.tally.expenses",
+     "name": "Tally",
+     "from": "1.5.7",
+     "to": "1.5.8"
+    },
+    {
+     "id": "arrowloop.halleluja.design",
+     "name": "ArrowLoop",
+     "from": "3.3.7",
+     "to": "3.3.8"
+    },
+    {
+     "id": "at.bitfire.davdroid",
+     "name": "DAVx⁵",
+     "from": "4.5.23-ose",
+     "to": "4.5.24-ose"
+    },
+    {
+     "id": "at.priv.graf.zazentimer",
+     "name": "Zazen Meditation Timer",
+     "from": "3.2.2",
+     "to": "3.2.3"
+    },
+    {
+     "id": "at.tomtasche.reader",
+     "name": "OpenDocument Reader",
+     "from": "4.28.0",
+     "to": "4.30.0"
+    },
+    {
+     "id": "bombvault.halleluja.design",
+     "name": "BombVault",
+     "from": "10.9.3",
+     "to": "10.9.4"
+    },
+    {
+     "id": "br.com.colman.petals",
+     "name": "Petals: Cannabis Use Tracker",
+     "from": "3.47.1",
+     "to": "3.47.2"
+    },
+    {
+     "id": "btools.routingapp",
+     "name": "BRouter",
+     "from": "1.7.10",
+     "to": "1.7.11"
+    },
+    {
+     "id": "camp.werewolf.infraarcana",
+     "name": "Infra Arcana",
+     "from": "24.0.0.2",
+     "to": "24.0.0.3"
+    },
+    {
+     "id": "cash.p.terminal",
+     "name": "P.CASH Crypto Wallet",
+     "from": "2.2.267",
+     "to": "2.3.268"
+    },
+    {
+     "id": "chat.psstpsst.app",
+     "name": "PsstPsst",
+     "from": "26.11.4",
+     "to": "26.12.1"
+    },
+    {
+     "id": "co.electriccoin.zcash.foss",
+     "name": "Zodl: Zcash Wallet",
+     "from": "3.21.2",
+     "to": "3.23.0"
+    },
+    {
+     "id": "codes.swistak.batterymonitor",
+     "name": "Battery Monitor",
+     "from": "2.2.0",
+     "to": "2.2.1"
+    },
+    {
+     "id": "com.Colota",
+     "name": "Colota - GPS Location Tracker",
+     "from": "1.22.1",
+     "to": "1.23.0"
+    },
+    {
+     "id": "com.StudyDesk.app",
+     "name": "StudyDesk",
+     "from": "1.23.0",
+     "to": "1.24.0"
+    },
+    {
+     "id": "com.acutis.firewall",
+     "name": "Acutis: Parental Control",
+     "from": "1.0.15",
+     "to": "1.0.16"
+    },
+    {
+     "id": "com.aeidolon.vaultexplorer",
+     "name": "Vault Explorer",
+     "from": "1.74.0",
+     "to": "1.75.0"
+    },
+    {
+     "id": "com.agepony.app",
+     "name": "AgePony: Encrypt & Sign",
+     "from": "5.3.1",
+     "to": "5.4.0"
+    },
+    {
+     "id": "com.akylas.enforcedoze",
+     "name": "EnforceDoze",
+     "from": "1.10.4",
+     "to": "1.10.5"
+    },
+    {
+     "id": "com.antoinelabpixel.boxingclock",
+     "name": "BoxingClock",
+     "from": "1.0.4",
+     "to": "1.0.8"
+    },
+    {
+     "id": "com.arceusvault.keel",
+     "name": "Keel",
+     "from": "1.2.1",
+     "to": "1.3.0"
+    },
+    {
+     "id": "com.ashkanrafiee.libresmsbackup",
+     "name": "Libre SMS Backup",
+     "from": "1.1.0",
+     "to": "1.2.0"
+    },
+    {
+     "id": "com.beemasfincon.cyclicalarms",
+     "name": "Cyclic Alarms",
+     "from": "2.4",
+     "to": "2.6"
+    },
+    {
+     "id": "com.binaryunit.aodled",
+     "name": "AODLed",
+     "from": "0.5",
+     "to": "0.6"
+    },
+    {
+     "id": "com.brahmadeo.supertonic.tts",
+     "name": "Supertonic TTS",
+     "from": "3.3.7",
+     "to": "3.3.8"
+    },
+    {
+     "id": "com.braniik.slate",
+     "name": "Slate",
+     "from": "1.3.1",
+     "to": "1.3.2"
+    },
+    {
+     "id": "com.bringyour.network",
+     "name": "URnetwork",
+     "from": "2026.12.12",
+     "to": "2026.12.19"
+    },
+    {
+     "id": "com.brokenpip3.fatto",
+     "name": "Fatto",
+     "from": "1.2.0",
+     "to": "1.3.1"
+    },
+    {
+     "id": "com.buge.appmanager",
+     "name": "Buge App Manager",
+     "from": "14.102.170",
+     "to": "14.104.172"
+    },
+    {
+     "id": "com.buge.files",
+     "name": "Buge Files",
+     "from": "2.60.86",
+     "to": "3.72.92"
+    },
+    {
+     "id": "com.bupkis.tirailleur",
+     "name": "Tirailleur",
+     "from": "1.2.0",
+     "to": "1.2.1"
+    },
+    {
+     "id": "com.capyreader.app",
+     "name": "Capy Reader",
+     "from": "2026.11.1217",
+     "to": "2026.12.1219"
+    },
+    {
+     "id": "com.chiller3.basicsync",
+     "name": "BasicSync",
+     "from": "3.34",
+     "to": "3.35"
+    },
+    {
+     "id": "com.chiller3.rsaf",
+     "name": "RSAF",
+     "from": "4.23",
+     "to": "4.24"
+    },
+    {
+     "id": "com.churan.shizako",
+     "name": "Shizako",
+     "from": "zako4.03hp-f",
+     "to": "zako4.20-f"
+    },
+    {
+     "id": "com.coinerella.peercoin",
+     "name": "Peercoin Wallet",
+     "from": "1.4.8",
+     "to": "1.4.9"
+    },
+    {
+     "id": "com.corphish.quicktools",
+     "name": "Text Tools",
+     "from": "3.0.0",
+     "to": "3.1.0"
+    },
+    {
+     "id": "com.dataespresso.squarechess",
+     "name": "Square Chess",
+     "from": "1.9.0",
+     "to": "1.10.0"
+    },
+    {
+     "id": "com.devasy.repforge",
+     "name": "RepForge",
+     "from": "2.2.6",
+     "to": "2.2.8"
+    },
+    {
+     "id": "com.devwithzachary.completelinuxinstaller",
+     "name": "Complete Linux Installer",
+     "from": "1.10.1",
+     "to": "1.11.0"
+    },
+    {
+     "id": "com.dmouayad.my_quran",
+     "name": "My Quran - قرآني",
+     "from": "1.8.2",
+     "to": "1.9.0"
+    },
+    {
+     "id": "com.dozingcatsoftware.cardswithcats",
+     "name": "Cards With Cats",
+     "from": "1.6.1",
+     "to": "1.7.0"
+    },
+    {
+     "id": "com.duckduckgo.mobile.android",
+     "name": "DuckDuckGo Privacy Browser",
+     "from": "5.306.0",
+     "to": "5.307.0"
+    },
+    {
+     "id": "com.egron.lampan",
+     "name": "Lampan",
+     "from": "0.6.4",
+     "to": "0.9.0"
+    },
+    {
+     "id": "com.enclavd.app",
+     "name": "Enclavd",
+     "from": "2.5.1",
+     "to": "2.5.2"
+    },
+    {
+     "id": "com.evb.folderplayer",
+     "name": "EVB Folder Player",
+     "from": "0.3.7",
+     "to": "0.5.0"
+    },
+    {
+     "id": "com.example.wiprober",
+     "name": "WiProber",
+     "from": "3.0.0",
+     "to": "3.1.0"
+    },
+    {
+     "id": "com.ferlagod.rocinante",
+     "name": "Rocinante",
+     "from": "1.4.4",
+     "to": "1.4.5"
+    },
+    {
+     "id": "com.fm619.paperphoneplus",
+     "name": "PaperPhonePlus",
+     "from": "2.8.3",
+     "to": "2.8.5"
+    },
+    {
+     "id": "com.fontstylr",
+     "name": "FontStylr",
+     "from": "v1.2",
+     "to": "v1.3"
+    },
+    {
+     "id": "com.foxdebug.acode",
+     "name": "Acode IDE: Terminal & AI Code",
+     "from": "1.13.10",
+     "to": "1.13.11"
+    },
+    {
+     "id": "com.fr3ts0n.ecu.gui.androbd",
+     "name": "AndrOBD",
+     "from": "V2.7.10",
+     "to": "V3.0.2"
+    },
+    {
+     "id": "com.freqcast",
+     "name": "Freqcast",
+     "from": "3.21.0",
+     "to": "3.22.0"
+    },
+    {
+     "id": "com.futsch1.medtimer",
+     "name": "MedTimer: Med & Pill Reminder",
+     "from": "1.26.10",
+     "to": "1.26.11"
+    },
+    {
+     "id": "com.galaxyrio.gracelauncher",
+     "name": "Grace Launcher",
+     "from": "1.3.1",
+     "to": "1.3.2"
+    },
+    {
+     "id": "com.gasperpintar.smokingtracker",
+     "name": "Smoking Tracker",
+     "from": "1.9.2",
+     "to": "2.0.0"
+    },
+    {
+     "id": "com.gemwallet.android",
+     "name": "Gem Wallet: Bitcoin, USDT, BNB",
+     "from": "2.114.113",
+     "to": "2.114.114"
+    },
+    {
+     "id": "com.georgernstgraf.polishedrecognition",
+     "name": "Polished Recognition",
+     "from": "1.6.2",
+     "to": "1.7.1"
+    },
+    {
+     "id": "com.github.emavgl.piggybankpro",
+     "name": "Oinkoin",
+     "from": "1.20.0",
+     "to": "1.22.0"
+    },
+    {
+     "id": "com.gokadzev.musify.fdroid",
+     "name": "Musify",
+     "from": "10.8.2",
+     "to": "10.8.3"
+    },
+    {
+     "id": "com.gorunjinian.metrovault",
+     "name": "MetroVault",
+     "from": "4.0.0",
+     "to": "4.1.0"
+    },
+    {
+     "id": "com.gwitko.conduit",
+     "name": "Conduit",
+     "from": "1.5.4-full",
+     "to": "1.5.4-full"
+    },
+    {
+     "id": "com.gymmane.app",
+     "name": "GymMane",
+     "from": "2.9.0",
+     "to": "2.9.0"
+    },
+    {
+     "id": "com.hanan_bhatti.cobalt",
+     "name": "Cobalt",
+     "from": "2.3.0",
+     "to": "2.4.1"
+    },
+    {
+     "id": "com.hatsyrei.maidnative",
+     "name": "Maid Native",
+     "from": "1.13.0",
+     "to": "1.15.0"
+    },
+    {
+     "id": "com.hazel.android",
+     "name": "Hazel",
+     "from": "2.3.20",
+     "to": "2.4.20"
+    },
+    {
+     "id": "com.hfut.schedule",
+     "name": "HFUT-Schedule",
+     "from": "4.22.1",
+     "to": "4.22.1.1"
+    },
+    {
+     "id": "com.invoiceninja.admin",
+     "name": "Invoice Ninja",
+     "from": "5.1.46",
+     "to": "5.1.47"
+    },
+    {
+     "id": "com.ismartcoding.plain",
+     "name": "PlainApp: Phone Web Portal",
+     "from": "3.3.25",
+     "to": "4.0.10"
+    },
+    {
+     "id": "com.jackbarkerapps.openkeep",
+     "name": "Open Keep",
+     "from": "6.3.0",
+     "to": "6.5.0"
+    },
+    {
+     "id": "com.jemcik.jemrec",
+     "name": "JemRec",
+     "from": "1.18.3",
+     "to": "1.19.2"
+    },
+    {
+     "id": "com.jherkenhoff.qalculate",
+     "name": "Qalculate!",
+     "from": "0.2.3",
+     "to": "0.2.4"
+    },
+    {
+     "id": "com.joebywan.daybook",
+     "name": "Daybook Puzzles: Daily Sudoku",
+     "from": "1.55.423",
+     "to": "1.55.427"
+    },
+    {
+     "id": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
+     "name": "Sumire Japanese Keyboard Lite F-Droid",
+     "from": "1.7.190-lite-fdroid",
+     "to": "1.7.195-lite-fdroid"
+    },
+    {
+     "id": "com.keepnc",
+     "name": "KeepNotes for Nextcloud",
+     "from": "1.2.0",
+     "to": "1.2.1"
+    },
+    {
+     "id": "com.klee.sapio",
+     "name": "Sapio",
+     "from": "3.0.1",
+     "to": "3.1.0"
+    },
+    {
+     "id": "com.leanbitlab.leantype",
+     "name": "LeanType Keyboard",
+     "from": "4.4.4",
+     "to": "4.4.5"
+    },
+    {
+     "id": "com.likhithpraveenk.storii",
+     "name": "Storii - audiobookshelf client",
+     "from": "0.14.1",
+     "to": "0.14.3"
+    },
+    {
+     "id": "com.limecore.nexus",
+     "name": "Nexus Command Center",
+     "from": "1.23.1",
+     "to": "1.24.0"
+    },
+    {
+     "id": "com.limecore.workouttracker",
+     "name": "LimeLog",
+     "from": "1.23.0",
+     "to": "1.24.0"
+    },
+    {
+     "id": "com.luc4n3x.levyra",
+     "name": "Levyra",
+     "from": "3.2.11",
+     "to": "3.2.12"
+    },
+    {
+     "id": "com.m57.hermescontrol",
+     "name": "Hermes Mobile",
+     "from": "5.2.0",
+     "to": "5.2.1"
+    },
+    {
+     "id": "com.mardous.booming",
+     "name": "Booming Music",
+     "from": "1.4.2",
+     "to": "1.4.3"
+    }
+   ]
+  },
+  {
    "time": "2026-12-20T23:50:57Z",
    "timestamp": 1797797630992,
    "counts": {
