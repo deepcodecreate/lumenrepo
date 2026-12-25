@@ -2,6 +2,199 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-25T20:15:04Z",
+   "timestamp": 1798224786000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 30
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "InfinityLoop1309.NewPipeEnhanced",
+     "name": "PipePipe",
+     "from": "5.6.2",
+     "to": "5.7.1"
+    },
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.26.1",
+     "to": "12.29.3"
+    },
+    {
+     "id": "app.fluffy",
+     "name": "Fluffy",
+     "from": "4.7.3",
+     "to": "4.7.4"
+    },
+    {
+     "id": "app.lawnchair",
+     "name": "Lawnchair",
+     "from": "15.Beta 3",
+     "to": "16.Beta 1"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.2.4",
+     "to": "2.3.2"
+    },
+    {
+     "id": "app.simple.inure",
+     "name": "Inure App Manager (Trial)",
+     "from": "build107.3.3",
+     "to": "build107.3.4"
+    },
+    {
+     "id": "at.bitfire.davdroid",
+     "name": "DAVx⁵",
+     "from": "4.5.23-ose",
+     "to": "4.5.24.1-ose"
+    },
+    {
+     "id": "br.com.colman.petals",
+     "name": "Petals: Cannabis Use Tracker",
+     "from": "3.47.1",
+     "to": "3.47.3"
+    },
+    {
+     "id": "ca.cgagnier.wlednativeandroid",
+     "name": "WLED",
+     "from": "8.1.1",
+     "to": "8.1.2"
+    },
+    {
+     "id": "com.aurora.store",
+     "name": "Aurora Store",
+     "from": "4.8.5",
+     "to": "4.8.6"
+    },
+    {
+     "id": "com.crazyunicorn.simplequizfr",
+     "name": "Simple Quiz FR",
+     "from": "2026.12.12",
+     "to": "2026.12.19"
+    },
+    {
+     "id": "com.isayso.fire2kodi",
+     "name": "Vushio Open (Fire2Kodi)",
+     "from": "0.91",
+     "to": "0.92"
+    },
+    {
+     "id": "com.sobuumedia.sobuu",
+     "name": "Sobuu",
+     "from": "1.6.0",
+     "to": "1.6.1"
+    },
+    {
+     "id": "com.wreckingbang.selftube",
+     "name": "Self.Tube",
+     "from": "0.2.3",
+     "to": "0.3.0"
+    },
+    {
+     "id": "com.zell_mbc.medilog",
+     "name": "MediLog",
+     "from": "4.0.0",
+     "to": "4.0.2"
+    },
+    {
+     "id": "de.thomaskuenneth.benice",
+     "name": "Be nice",
+     "from": "2.4.6",
+     "to": "2.4.8"
+    },
+    {
+     "id": "dev.bg.bikebridge",
+     "name": "BikeBridge",
+     "from": "0.3.3",
+     "to": "0.4.0"
+    },
+    {
+     "id": "dev.bg.jetbird",
+     "name": "JetBird",
+     "from": "1.10.1",
+     "to": "1.10.2"
+    },
+    {
+     "id": "dev.djara.wafrn_rn",
+     "name": "WAFRN",
+     "from": "1.18.4",
+     "to": "1.19.1"
+    },
+    {
+     "id": "finance.reckoner.app",
+     "name": "Reckoner",
+     "from": "6.7.3",
+     "to": "7.0.0"
+    },
+    {
+     "id": "it.fast4x.riplay",
+     "name": "RiPlay",
+     "from": "0.8.9",
+     "to": "0.8.10"
+    },
+    {
+     "id": "ls.bloomee.musicplayer",
+     "name": "Bloomee",
+     "from": "3.1.2",
+     "to": "3.2.0"
+    },
+    {
+     "id": "net.rpdev.opentodolist",
+     "name": "OpenTodoList",
+     "from": "3.52.0",
+     "to": "3.53.0"
+    },
+    {
+     "id": "nodomain.freeyourgadget.gadgetbridge",
+     "name": "Gadgetbridge",
+     "from": "2026.11.1",
+     "to": "2026.12.0"
+    },
+    {
+     "id": "org.courville.nova",
+     "name": "Nova Video Player",
+     "from": "6.6.15-20261216.1554",
+     "to": "6.6.16-20261218.2236"
+    },
+    {
+     "id": "org.cryptomator",
+     "name": "Cryptomator",
+     "from": "3.1.0",
+     "to": "3.2.0"
+    },
+    {
+     "id": "org.unifiedpush.distributor.fcm",
+     "name": "gCompat-UP",
+     "from": "2.1.2",
+     "to": "2.2.0"
+    },
+    {
+     "id": "org.unifiedpush.distributor.nextpush",
+     "name": "NextPush",
+     "from": "2.4.2",
+     "to": "2.5.0"
+    },
+    {
+     "id": "org.unifiedpush.distributor.sunup",
+     "name": "Sunup",
+     "from": "1.3.3",
+     "to": "1.4.0"
+    },
+    {
+     "id": "si.brezavta.mobile",
+     "name": "brezavta.si",
+     "from": "1.4.0",
+     "to": "1.5.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-22T21:41:18Z",
    "timestamp": 1797972310000,
    "counts": {
