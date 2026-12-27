@@ -2,6 +2,619 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-27T18:41:50Z",
+   "timestamp": 1798388983000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 140
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "app.comaps",
+     "name": "CoMaps - Hike, Bike, Drive Offline with Privacy",
+     "from": "2026.11.07-16",
+     "to": "2026.12.27-9"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.3.2",
+     "to": "2.3.3"
+    },
+    {
+     "id": "app.simple.peri",
+     "name": "Peristyle",
+     "from": "v9.8.8",
+     "to": "v9.9.0"
+    },
+    {
+     "id": "cat.mvmike.minimalcalendarwidget",
+     "name": "MinCal Widget",
+     "from": "2.23.0",
+     "to": "2.26.0"
+    },
+    {
+     "id": "com.Colota",
+     "name": "Colota - GPS Location Tracker",
+     "from": "1.22.1",
+     "to": "1.23.0"
+    },
+    {
+     "id": "com.akylas.cardwallet",
+     "name": "OSS Card Wallet",
+     "from": "2.00.3.92",
+     "to": "2.00.4.93"
+    },
+    {
+     "id": "com.akylas.documentscanner",
+     "name": "OSS Document Scanner",
+     "from": "2.00.3.169",
+     "to": "2.00.4.170"
+    },
+    {
+     "id": "com.akylas.enforcedoze",
+     "name": "EnforceDoze",
+     "from": "1.10.4",
+     "to": "1.10.9"
+    },
+    {
+     "id": "com.akylas.weather",
+     "name": "OSS Weather",
+     "from": "4.03.1.199",
+     "to": "4.03.2.200"
+    },
+    {
+     "id": "com.appmindlab.nano",
+     "name": "neutriNote CE",
+     "from": "4.7.0",
+     "to": "4.7.1"
+    },
+    {
+     "id": "com.audiobookshelf.app",
+     "name": "Audiobookshelf",
+     "from": "0.14.2-beta",
+     "to": "0.14.3-beta"
+    },
+    {
+     "id": "com.capyreader.app",
+     "name": "Capy Reader",
+     "from": "2026.11.1217",
+     "to": "2026.12.1219"
+    },
+    {
+     "id": "com.catpuppyapp.hahanote",
+     "name": "HahaNote",
+     "from": "1.0.20",
+     "to": "1.0.21"
+    },
+    {
+     "id": "com.catpuppyapp.puppygit.play.pro",
+     "name": "PuppyGit",
+     "from": "1.1.6.0",
+     "to": "1.1.6.1"
+    },
+    {
+     "id": "com.cho3ek89.ChronoRover",
+     "name": "ChronoRover",
+     "from": "1.2.0",
+     "to": "1.3.0"
+    },
+    {
+     "id": "com.craxiom.networksurvey",
+     "name": "Network Survey",
+     "from": "2.1",
+     "to": "2.2"
+    },
+    {
+     "id": "com.cuscus.wifiaudiostreaming",
+     "name": "WiFi Audio Streaming",
+     "from": "1.2.1",
+     "to": "2.0.0"
+    },
+    {
+     "id": "com.daklok.biblelockscreen",
+     "name": "Bible Lock Screen",
+     "from": "2.4",
+     "to": "2.5"
+    },
+    {
+     "id": "com.daniebeler.pfpixelix",
+     "name": "Pixelix",
+     "from": "5.2.2",
+     "to": "5.3.1"
+    },
+    {
+     "id": "com.demizo.daily_you",
+     "name": "Daily You",
+     "from": "3.11.1",
+     "to": "3.13.0"
+    },
+    {
+     "id": "com.deniscerri.ytdl",
+     "name": "YTDLnis",
+     "from": "1.9.1.1",
+     "to": "1.9.2"
+    },
+    {
+     "id": "com.desarrollodroide.pagekeeper",
+     "name": "Shiori",
+     "from": "1.54.00",
+     "to": "1.54.01"
+    },
+    {
+     "id": "com.dessalines.thumbkey",
+     "name": "Thumb-Key",
+     "from": "6.1.0",
+     "to": "6.1.1"
+    },
+    {
+     "id": "com.dresos.dressecurecomms",
+     "name": "DresSecureComms",
+     "from": "1.9.2",
+     "to": "1.9.3"
+    },
+    {
+     "id": "com.eblan.launcher",
+     "name": "Yagni Launcher",
+     "from": "1.2.1-alpha",
+     "to": "1.2.2-alpha"
+    },
+    {
+     "id": "com.eddyizm.degoogled.tempus",
+     "name": "Tempus",
+     "from": "4.34.0",
+     "to": "4.35.0"
+    },
+    {
+     "id": "com.eliasbuenosdias.geogas",
+     "name": "GeoGas",
+     "from": "1.0.3",
+     "to": "1.0.6"
+    },
+    {
+     "id": "com.fibelatti.photowidget",
+     "name": "Material Photo Widget",
+     "from": "1.50.1",
+     "to": "1.51.1"
+    },
+    {
+     "id": "com.fixupxer",
+     "name": "FixupXer - URL Enhancer",
+     "from": "2.11.4",
+     "to": "2.11.6"
+    },
+    {
+     "id": "com.flux",
+     "name": "Flux",
+     "from": "3.2.5",
+     "to": "3.2.6"
+    },
+    {
+     "id": "com.futsch1.medtimer",
+     "name": "MedTimer: Med & Pill Reminder",
+     "from": "1.26.10",
+     "to": "1.26.11"
+    },
+    {
+     "id": "com.gasperpintar.smokingtracker",
+     "name": "Smoking Tracker",
+     "from": "1.9.2",
+     "to": "2.0.0"
+    },
+    {
+     "id": "com.github.enteraname74.soulsearching",
+     "name": "Soul Searching",
+     "from": "0.17.3",
+     "to": "0.18.0"
+    },
+    {
+     "id": "com.github.frimtec.android.securesmsproxy",
+     "name": "S2MSP",
+     "from": "3.8.1",
+     "to": "3.8.2"
+    },
+    {
+     "id": "com.github.nicorac.bcrgui",
+     "name": "BCR-GUI",
+     "from": "1.16.0",
+     "to": "1.16.2"
+    },
+    {
+     "id": "com.github.stsaz.phiola",
+     "name": "phiola",
+     "from": "2.16",
+     "to": "2.17"
+    },
+    {
+     "id": "com.gokadzev.musify",
+     "name": "Musify",
+     "from": "10.8.2",
+     "to": "10.8.3"
+    },
+    {
+     "id": "com.gooseberrydevelopment.pinepods",
+     "name": "PinePods",
+     "from": "0.9.2",
+     "to": "0.9.3"
+    },
+    {
+     "id": "com.harsh.shah.saavnmp3",
+     "name": "Melotune",
+     "from": "1.0.25",
+     "to": "1.0.27"
+    },
+    {
+     "id": "com.hjiangsu.thunder",
+     "name": "Thunder for Lemmy",
+     "from": "0.8.6",
+     "to": "0.9.1"
+    },
+    {
+     "id": "com.iiordanov.freeaRDP",
+     "name": "aRDP Free",
+     "from": "v6.5.0",
+     "to": "v6.5.1"
+    },
+    {
+     "id": "com.iiordanov.freebVNC",
+     "name": "bVNC Free",
+     "from": "v6.5.0",
+     "to": "v6.5.1"
+    },
+    {
+     "id": "com.kitsumed.shizucallrecorder",
+     "name": "ShizuCallRecorder",
+     "from": "2.0.0",
+     "to": "2.1.0"
+    },
+    {
+     "id": "com.kunzisoft.keepass.free",
+     "name": "KeePassDX Free - FOSS Password Safe",
+     "from": "4.6.2",
+     "to": "4.6.3"
+    },
+    {
+     "id": "com.kunzisoft.keepass.libre",
+     "name": "KeePassDX Libre - FOSS Password Safe",
+     "from": "4.6.2",
+     "to": "4.6.3"
+    },
+    {
+     "id": "com.leanbitlab.ltvL",
+     "name": "LTvLauncher",
+     "from": "2026.12.13",
+     "to": "2026.12.25"
+    },
+    {
+     "id": "com.leekleak.trafficlight.lite",
+     "name": "Traffic Light Lite",
+     "from": "3.4.5",
+     "to": "4.0"
+    },
+    {
+     "id": "com.likhithpraveenk.storii",
+     "name": "Storii - audiobookshelf client",
+     "from": "0.14.1",
+     "to": "0.14.3"
+    },
+    {
+     "id": "com.livefast.eattrash.raccoonforfriendica",
+     "name": "Raccoon",
+     "from": "1.2.2",
+     "to": "1.2.3"
+    },
+    {
+     "id": "com.looker.droidify",
+     "name": "Droid-ify",
+     "from": "0.7.8",
+     "to": "0.7.9"
+    },
+    {
+     "id": "com.maelchiotti.localmaterialnotes",
+     "name": "Material Notes",
+     "from": "2.3.0",
+     "to": "2.4.0"
+    },
+    {
+     "id": "com.mardous.booming",
+     "name": "Booming Music",
+     "from": "1.4.2",
+     "to": "1.4.3"
+    },
+    {
+     "id": "com.maxrave.simpmusic",
+     "name": "SimpMusic",
+     "from": "2.8.0",
+     "to": "2.9.0"
+    },
+    {
+     "id": "com.oksigenia.oksigenia_sos",
+     "name": "Oksigenia SOS",
+     "from": "4.4.0",
+     "to": "4.4.3"
+    },
+    {
+     "id": "com.omaawr.tuisku",
+     "name": "Tuisku",
+     "from": "1.4.3-1",
+     "to": "1.4.4-1"
+    },
+    {
+     "id": "com.opennotes",
+     "name": "Open Notes",
+     "from": "1.4.2",
+     "to": "1.4.3"
+    },
+    {
+     "id": "com.pg_axis.ytcnv",
+     "name": "YouTube Conv.axs",
+     "from": "3.17.2",
+     "to": "3.18.0"
+    },
+    {
+     "id": "com.phoebesoftware.xrooster",
+     "name": "xrooster",
+     "from": "1.2.5",
+     "to": "1.2.6"
+    },
+    {
+     "id": "com.pyu.koremd",
+     "name": "KoreMD (Really)?",
+     "from": "1.1.11",
+     "to": "1.1.12"
+    },
+    {
+     "id": "com.quranapp.android",
+     "name": "QuranApp",
+     "from": "2026.12.15.1",
+     "to": "2026.12.21.1"
+    },
+    {
+     "id": "com.rajmani7584.payloaddumper",
+     "name": "Payload Dumper",
+     "from": "5.2",
+     "to": "5.3"
+    },
+    {
+     "id": "com.razeeman.util.simpletimetracker",
+     "name": "Simple Time Tracker",
+     "from": "1.62",
+     "to": "1.63"
+    },
+    {
+     "id": "com.rosan.dhizuku",
+     "name": "Dhizuku",
+     "from": "2.13.1",
+     "to": "2.14.0"
+    },
+    {
+     "id": "com.roundsalmon4.appverifier",
+     "name": "AppVerifier BG",
+     "from": "0.9.2",
+     "to": "0.9.4"
+    },
+    {
+     "id": "com.samyak.repostore",
+     "name": "RepoStore",
+     "from": "1.0.22",
+     "to": "1.0.25"
+    },
+    {
+     "id": "com.schwegelbin.openbible",
+     "name": "OpenBible",
+     "from": "3.5.0",
+     "to": "3.5.1"
+    },
+    {
+     "id": "com.serranoie.app.minus",
+     "name": "Minus",
+     "from": "2.2.1",
+     "to": "2.4.0"
+    },
+    {
+     "id": "com.shub39.dharmik.online",
+     "name": "Dharmik: Bhagavad Gita Reader",
+     "from": "4.4.0",
+     "to": "4.4.1"
+    },
+    {
+     "id": "com.shub39.grit",
+     "name": "Grit: Habit Tracker, ToDo List",
+     "from": "6.5.4",
+     "to": "6.5.7"
+    },
+    {
+     "id": "com.shub39.rush",
+     "name": "Rush: Lyrics, Karaoke & Cards",
+     "from": "7.5.5",
+     "to": "7.5.8"
+    },
+    {
+     "id": "com.shuyu.gsygithub.gsygithubappflutter",
+     "name": "GSYGithubAppFlutter",
+     "from": "8.2.1",
+     "to": "8.2.6"
+    },
+    {
+     "id": "com.sidhant.periodictable",
+     "name": "Periodic Table",
+     "from": "1.0.4",
+     "to": "1.0.5"
+    },
+    {
+     "id": "com.sidhant.wallet",
+     "name": "Wallet: Offline Card Manager",
+     "from": "2.0.3",
+     "to": "2.0.4"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "338.0",
+     "to": "346.0"
+    },
+    {
+     "id": "com.sosauce.cutemusic",
+     "name": "Chocola",
+     "from": "4.5.1",
+     "to": "4.5.2"
+    },
+    {
+     "id": "com.starry.myne",
+     "name": "Myne: Download & Read eBooks",
+     "from": "5.1.0",
+     "to": "5.2.0"
+    },
+    {
+     "id": "com.steel101.musicplayer",
+     "name": "music player auto",
+     "from": "1.0.20",
+     "to": "1.0.39"
+    },
+    {
+     "id": "com.surfaceocean.nexttraceroute",
+     "name": "NextTraceroute",
+     "from": "0.1.7",
+     "to": "0.2.2"
+    },
+    {
+     "id": "com.svenjacobs.app.leon",
+     "name": "Léon – The URL Cleaner",
+     "from": "75",
+     "to": "76"
+    },
+    {
+     "id": "com.sztorm.notecalendar",
+     "name": "Note Calendar",
+     "from": "2.4.0",
+     "to": "2.4.1"
+    },
+    {
+     "id": "com.tw.clipshare",
+     "name": "ClipShare",
+     "from": "4.4.0",
+     "to": "4.5.0"
+    },
+    {
+     "id": "com.uc.caffeine",
+     "name": "Caffeine Health",
+     "from": "2.6.0",
+     "to": "3.0.0"
+    },
+    {
+     "id": "com.vivi.vivimusic",
+     "name": "vivi",
+     "from": "7.0.4",
+     "to": "7.0.5"
+    },
+    {
+     "id": "com.vpnhood.client.android.web",
+     "name": "VpnHood! CLIENT: Self-host VPN",
+     "from": "9.1.893",
+     "to": "9.1.909"
+    },
+    {
+     "id": "com.wardellbagby.lyricistant",
+     "name": "Lyricistant",
+     "from": "3.5.2",
+     "to": "3.6.0"
+    },
+    {
+     "id": "com.yoshi.rain",
+     "name": "Rain",
+     "from": "1.3.19",
+     "to": "1.4.1"
+    },
+    {
+     "id": "de.dbauer.expensetracker",
+     "name": "Recurring Expense Tracker",
+     "from": "0.21.5",
+     "to": "0.22.0"
+    },
+    {
+     "id": "de.ericz.worldclockv2",
+     "name": "World Clock v2",
+     "from": "1.14.0",
+     "to": "1.14.1"
+    },
+    {
+     "id": "de.fampopprol.dhbwhorb",
+     "name": "Horb Students App",
+     "from": "v3.1.0",
+     "to": "v3.1.1"
+    },
+    {
+     "id": "de.georgsieber.customerdb",
+     "name": "Customer Database",
+     "from": "3.12.2",
+     "to": "3.12.3"
+    },
+    {
+     "id": "de.kitshn.android",
+     "name": "kitshn (for Tandoor)",
+     "from": "2.1.6",
+     "to": "2.2.0"
+    },
+    {
+     "id": "de.mepi0011.openinghoursmanager",
+     "name": "Opening Hours Manager",
+     "from": "1.2",
+     "to": "1.3"
+    },
+    {
+     "id": "de.michelinside.glucodatahandler",
+     "name": "GlucoDataHandler",
+     "from": "2.5.1",
+     "to": "2.5.1.1"
+    },
+    {
+     "id": "de.mm20.launcher2.release",
+     "name": "Kvaesitso",
+     "from": "1.42.1",
+     "to": "1.42.2"
+    },
+    {
+     "id": "de.oeffisounds.app",
+     "name": "Öffi Sounds",
+     "from": "2.11.2",
+     "to": "2.11.3"
+    },
+    {
+     "id": "dev.anilbeesetti.nextplayer",
+     "name": "Next Player",
+     "from": "0.21.0",
+     "to": "0.22.0"
+    },
+    {
+     "id": "dev.dettmer.simplenotes",
+     "name": "Simple Notes Sync",
+     "from": "2.26.0",
+     "to": "2.27.0"
+    },
+    {
+     "id": "dev.djara.wafrn_rn",
+     "name": "WAFRN",
+     "from": "1.19.1",
+     "to": "1.19.2"
+    },
+    {
+     "id": "dev.imranr.obtainium",
+     "name": "Obtainium",
+     "from": "1.7.5",
+     "to": "1.7.6"
+    },
+    {
+     "id": "dev.leonlatsch.photok",
+     "name": "Photok - Secure Photo Vault",
+     "from": "3.11.0",
+     "to": "3.12.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-25T20:15:04Z",
    "timestamp": 1798224786000,
    "counts": {

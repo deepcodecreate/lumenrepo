@@ -1,14 +1,14 @@
 {
  "source": "IzzyOnDroid",
- "sourceTimestamp": 1798224786000,
- "sourceSha256": "8f2e50a88da2594af1596a95fb3473492b12c858c6e7206c6d966143ddeca869",
+ "sourceTimestamp": 1798388983000,
+ "sourceSha256": "1625f79fafda822cb72d24919b29c82713817326a9b1a9b10b239fbfa360d550",
  "packages": 1406,
- "sha256": "549ff22abef601aa735f18dd4d3637834d2e38c2b4f324adbe04dac0c1de2c0a",
- "size": 5436299,
+ "sha256": "49f3243607be0307605d966012bd0c242d4b3d431a672a65f764e8f99720f1a1",
+ "size": 5440025,
  "lite": {
   "name": "index-lite-v2.json",
-  "sha256": "f06993a8d9e21d758e393c46a9c483c0ca80baa138146889b08413d349d50adc",
-  "size": 1880411
+  "sha256": "b794f14950417de15a4abe148c87081e0161bede6a7aa03bec7ed9065be32247",
+  "size": 1880872
  },
- "updated": "2026-12-25T20:15:04Z"
+ "updated": "2026-12-27T18:41:50Z"
 }
