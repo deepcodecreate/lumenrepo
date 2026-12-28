@@ -2,6 +2,205 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-28T20:50:25Z",
+   "timestamp": 1798484474000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 31
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "cat.mvmike.minimalcalendarwidget",
+     "name": "MinCal Widget",
+     "from": "2.26.0",
+     "to": "2.27.0"
+    },
+    {
+     "id": "com.afaneca.myfin",
+     "name": "MyFin",
+     "from": "3.2.0",
+     "to": "3.3.0"
+    },
+    {
+     "id": "com.cliambrown.pilltime",
+     "name": "Pill Time",
+     "from": "25.0",
+     "to": "26.0"
+    },
+    {
+     "id": "com.craigd.lmsmaterial.app",
+     "name": "Lyrion",
+     "from": "0.10.1",
+     "to": "0.11.0"
+    },
+    {
+     "id": "com.cuscus.wifiaudiostreaming",
+     "name": "WiFi Audio Streaming",
+     "from": "2.0.0",
+     "to": "2.0.1"
+    },
+    {
+     "id": "com.eblan.launcher",
+     "name": "Yagni Launcher",
+     "from": "1.2.2-alpha",
+     "to": "1.2.3-alpha"
+    },
+    {
+     "id": "com.fibelatti.photowidget",
+     "name": "Material Photo Widget",
+     "from": "1.51.1",
+     "to": "1.51.2"
+    },
+    {
+     "id": "com.flashsphere.privatednsqs",
+     "name": "Private DNS Quick Setting",
+     "from": "3.7",
+     "to": "4.1"
+    },
+    {
+     "id": "com.flashsphere.privatednsqs.nolauncher",
+     "name": "Private DNS QS (no launcher)",
+     "from": "3.7",
+     "to": "4.1"
+    },
+    {
+     "id": "com.flux",
+     "name": "Flux",
+     "from": "3.2.6",
+     "to": "3.2.7"
+    },
+    {
+     "id": "com.github.warren_bank.exoplayer_airplay_receiver",
+     "name": "ExoAirPlayer",
+     "from": "003.15.03-23API",
+     "to": "003.15.04-23API"
+    },
+    {
+     "id": "com.likhithpraveenk.storii",
+     "name": "Storii - audiobookshelf client",
+     "from": "0.14.3",
+     "to": "0.15.0"
+    },
+    {
+     "id": "com.lokewt.potd",
+     "name": "ProverbOTD",
+     "from": "0.1.2",
+     "to": "0.1.3"
+    },
+    {
+     "id": "com.shub39.dharmik.online",
+     "name": "Dharmik: Bhagavad Gita Reader",
+     "from": "4.4.1",
+     "to": "4.4.2"
+    },
+    {
+     "id": "com.shub39.rush",
+     "name": "Rush: Lyrics, Karaoke & Cards",
+     "from": "7.5.8",
+     "to": "7.6.0"
+    },
+    {
+     "id": "com.sidhant.wallet",
+     "name": "Wallet: Offline Card Manager",
+     "from": "2.0.4",
+     "to": "2.0.5"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "346.0",
+     "to": "347.0"
+    },
+    {
+     "id": "com.sztorm.notecalendar",
+     "name": "Note Calendar",
+     "from": "2.4.1",
+     "to": "2.4.2"
+    },
+    {
+     "id": "com.tomclaw.appsend",
+     "name": "Appteka",
+     "from": "23.0",
+     "to": "24.0"
+    },
+    {
+     "id": "com.viscouspot.gitsync",
+     "name": "GitSync",
+     "from": "1.8.66",
+     "to": "1.8.69"
+    },
+    {
+     "id": "de.mepi0011.openinghoursmanager",
+     "name": "Opening Hours Manager",
+     "from": "1.3",
+     "to": "1.4.0"
+    },
+    {
+     "id": "dev.djara.wafrn_rn",
+     "name": "WAFRN",
+     "from": "1.19.2",
+     "to": "1.20.1"
+    },
+    {
+     "id": "dev.zwander.lemmyredirect",
+     "name": "Lemmy Redirect",
+     "from": "1.16.7",
+     "to": "1.16.8"
+    },
+    {
+     "id": "dev.zwander.mastodonredirect",
+     "name": "Mastodon Redirect",
+     "from": "1.16.7",
+     "to": "1.16.8"
+    },
+    {
+     "id": "dev.zwander.peertuberedirect",
+     "name": "PeerTube Redirect",
+     "from": "1.16.7",
+     "to": "1.16.8"
+    },
+    {
+     "id": "io.github.giuig.auraninja",
+     "name": "Auraninja",
+     "from": "1.8.0",
+     "to": "1.8.1"
+    },
+    {
+     "id": "io.github.samolego.canta",
+     "name": "Canta",
+     "from": "4.1.0",
+     "to": "4.3.0"
+    },
+    {
+     "id": "moe.sable.client",
+     "name": "Sable",
+     "from": "26.12.3",
+     "to": "26.12.5"
+    },
+    {
+     "id": "net.kollnig.missioncontrol",
+     "name": "TrackerControl",
+     "from": "2026.11.01",
+     "to": "2026.12.26"
+    },
+    {
+     "id": "org.elnix.dragonlauncher",
+     "name": "Dragon Launcher",
+     "from": "4.7.5 (Têtard)",
+     "to": "4.7.6 (Têtard)"
+    },
+    {
+     "id": "org.lyrion.squeezelite",
+     "name": "Squeezelite",
+     "from": "0.10.1",
+     "to": "0.11.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-27T18:41:50Z",
    "timestamp": 1798388983000,
    "counts": {
