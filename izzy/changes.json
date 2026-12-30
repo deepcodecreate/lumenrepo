@@ -2,6 +2,133 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-30T20:44:04Z",
+   "timestamp": 1798658239000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 19
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.29.4",
+     "to": "12.29.5"
+    },
+    {
+     "id": "app.pachli",
+     "name": "Pachli for Mastodon",
+     "from": "3.11.0",
+     "to": "3.12.0"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.3.3",
+     "to": "2.3.4"
+    },
+    {
+     "id": "app.simple.inure",
+     "name": "Inure App Manager (Trial)",
+     "from": "build107.3.4",
+     "to": "build107.3.5"
+    },
+    {
+     "id": "com.best.deskclock",
+     "name": "Clock",
+     "from": "2.41",
+     "to": "2.42"
+    },
+    {
+     "id": "com.etrisad.zenith",
+     "name": "Zenith",
+     "from": "1.6.7",
+     "to": "1.6.8"
+    },
+    {
+     "id": "com.flux",
+     "name": "Flux",
+     "from": "3.2.7",
+     "to": "3.2.8"
+    },
+    {
+     "id": "com.gokadzev.musify",
+     "name": "Musify",
+     "from": "10.8.3",
+     "to": "10.9.0"
+    },
+    {
+     "id": "com.leekleak.trafficlight.lite",
+     "name": "Traffic Light Lite",
+     "from": "4.0",
+     "to": "4.0.1"
+    },
+    {
+     "id": "com.roundsalmon4.appverifier",
+     "name": "AppVerifier BG",
+     "from": "0.9.4",
+     "to": "0.9.5"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "347.0",
+     "to": "348.0"
+    },
+    {
+     "id": "com.vpnhood.client.android.web",
+     "name": "VpnHood! CLIENT: Self-host VPN",
+     "from": "9.1.909",
+     "to": "9.1.911"
+    },
+    {
+     "id": "de.dbauer.expensetracker",
+     "name": "Recurring Expense Tracker",
+     "from": "0.22.0",
+     "to": "0.23.0"
+    },
+    {
+     "id": "de.ph1b.audiobook",
+     "name": "Voice Audiobook Player",
+     "from": "26.12.5",
+     "to": "26.12.7"
+    },
+    {
+     "id": "de.qwerty287.ftpclient",
+     "name": "FTPClient",
+     "from": "4.0.0",
+     "to": "4.1.0"
+    },
+    {
+     "id": "dev.bg.bikebridge",
+     "name": "BikeBridge",
+     "from": "0.4.0",
+     "to": "0.5.0"
+    },
+    {
+     "id": "io.github.samolego.canta",
+     "name": "Canta",
+     "from": "4.3.0",
+     "to": "4.3.1"
+    },
+    {
+     "id": "me.bmax.apatch",
+     "name": "APatch",
+     "from": "0355948",
+     "to": "6ccd02f"
+    },
+    {
+     "id": "org.wisso.newpipematerial",
+     "name": "WizeStream",
+     "from": "1.71.0",
+     "to": "1.72.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-29T18:55:40Z",
    "timestamp": 1798570220000,
    "counts": {
