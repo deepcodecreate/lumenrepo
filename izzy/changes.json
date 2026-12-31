@@ -2,6 +2,181 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2026-12-31T22:05:20Z",
+   "timestamp": 1798742693000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 27
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.29.5",
+     "to": "12.29.6"
+    },
+    {
+     "id": "app.inkos",
+     "name": "inkOS - Text based & E-ink friendly Launcher",
+     "from": "0.6",
+     "to": "0.7"
+    },
+    {
+     "id": "com.darkrockstudios.apps.hammer.android",
+     "name": "Hammer",
+     "from": "4.0.3",
+     "to": "4.1.0"
+    },
+    {
+     "id": "com.dede.android_eggs",
+     "name": "Easter Eggs",
+     "from": "5.8.2",
+     "to": "5.8.3"
+    },
+    {
+     "id": "com.deepanjanxyz.notepad",
+     "name": "Elite Memo Pro",
+     "from": "1.3.0-beta01",
+     "to": "1.3.0-beta02"
+    },
+    {
+     "id": "com.eblan.launcher",
+     "name": "Yagni Launcher",
+     "from": "1.2.3-alpha",
+     "to": "1.2.4-alpha"
+    },
+    {
+     "id": "com.isayso.fire2kodi",
+     "name": "Vushio Open (Fire2Kodi)",
+     "from": "0.92",
+     "to": "0.93"
+    },
+    {
+     "id": "com.onemoresecret",
+     "name": "OneMoreSecret",
+     "from": "1.1",
+     "to": "1.2"
+    },
+    {
+     "id": "com.openappslabs.coffee",
+     "name": "Coffee",
+     "from": "1.7.1",
+     "to": "1.8.0"
+    },
+    {
+     "id": "com.openappslabs.fiveg",
+     "name": "5G",
+     "from": "1.4.0",
+     "to": "1.5.0"
+    },
+    {
+     "id": "com.openappslabs.jotter",
+     "name": "Jotter",
+     "from": "2.5.1",
+     "to": "2.6.0"
+    },
+    {
+     "id": "com.particlesdevs.photoncamera.app",
+     "name": "PhotonCamera",
+     "from": "0.98",
+     "to": "0.98"
+    },
+    {
+     "id": "com.phstudio.freetv",
+     "name": "Free TV",
+     "from": "1.5",
+     "to": "1.6"
+    },
+    {
+     "id": "com.samleatherdale.openwith.floss",
+     "name": "Open Link With: Redux",
+     "from": "3.4.0-floss",
+     "to": "2026.12.2-floss"
+    },
+    {
+     "id": "com.snooptiger9.bkey",
+     "name": "bkey",
+     "from": "348.0",
+     "to": "349.0"
+    },
+    {
+     "id": "com.trianguloy.urlchecker",
+     "name": "URLCheck",
+     "from": "3.5",
+     "to": "3.6"
+    },
+    {
+     "id": "com.viscouspot.gitsync",
+     "name": "GitSync",
+     "from": "1.8.69",
+     "to": "1.8.71"
+    },
+    {
+     "id": "com.ztftrue.music",
+     "name": "MonsterMusic",
+     "from": "0.1.86",
+     "to": "0.1.87"
+    },
+    {
+     "id": "de.praecipitator.literaplayer",
+     "name": "LiteraPlayer",
+     "from": "1.3",
+     "to": "1.4beta"
+    },
+    {
+     "id": "dev.bg.jetbird",
+     "name": "JetBird",
+     "from": "1.10.2",
+     "to": "1.10.3"
+    },
+    {
+     "id": "dev.leonlatsch.photok",
+     "name": "Photok - Secure Photo Vault",
+     "from": "3.12.0",
+     "to": "3.13.0"
+    },
+    {
+     "id": "devs.org.calculator",
+     "name": "Calculator - Hide Files",
+     "from": "2.1.12",
+     "to": "2.1.13"
+    },
+    {
+     "id": "io.github.aedev.flow",
+     "name": "Flow",
+     "from": "3.0.5",
+     "to": "3.1.0"
+    },
+    {
+     "id": "org.application.shikiapp",
+     "name": "ShikiApp",
+     "from": "alpha-0.8.8",
+     "to": "alpha-0.8.9"
+    },
+    {
+     "id": "org.schabi.newpipe",
+     "name": "NewPipe",
+     "from": "0.29.3",
+     "to": "0.29.4"
+    },
+    {
+     "id": "org.wisso.newpipematerial",
+     "name": "WizeStream",
+     "from": "1.72.0",
+     "to": "1.73.0"
+    },
+    {
+     "id": "xyz.malkki.neostumbler.fdroid",
+     "name": "NeoStumbler",
+     "from": "2.5.1",
+     "to": "2.5.2"
+    }
+   ]
+  },
+  {
    "time": "2026-12-30T20:44:04Z",
    "timestamp": 1798658239000,
    "counts": {
