@@ -2,6 +2,811 @@
  "source": "F-Droid",
  "entries": [
   {
+   "time": "2027-01-01T18:19:59Z",
+   "timestamp": 1798779729419,
+   "counts": {
+    "added": 36,
+    "removed": 2,
+    "updated": 231
+   },
+   "added": [
+    {
+     "id": "am.cyberhayq.chat",
+     "name": "Tatrak XMPP messenger",
+     "version": "0.9.0"
+    },
+    {
+     "id": "andromedvn.heuristic.activity.tracker",
+     "name": "HAT",
+     "version": "1.2.1"
+    },
+    {
+     "id": "ca.michaelmaguire.languages.dialett.rogn",
+     "name": "Dialett da Rögn",
+     "version": "1.1.1"
+    },
+    {
+     "id": "cc.screenguard.mobile",
+     "name": "ScreenGuard",
+     "version": "0.0.21"
+    },
+    {
+     "id": "com.ali3nated0.rateme",
+     "name": "Rate Me!",
+     "version": "2.0.4-1"
+    },
+    {
+     "id": "com.castbridge",
+     "name": "CastBridge: Audio to Speakers",
+     "version": "1.0.5"
+    },
+    {
+     "id": "com.crest247.flickbopomofo",
+     "name": "Flick注音輸入法",
+     "version": "1.0.4"
+    },
+    {
+     "id": "com.crystalclock.app",
+     "name": "Crystal Clock",
+     "version": "1.0"
+    },
+    {
+     "id": "com.deutsia.pinfold",
+     "name": "Pinfold",
+     "version": "0.2.17"
+    },
+    {
+     "id": "com.fearmikey.projectreporter",
+     "name": "ProjectReporter",
+     "version": "1.7.0"
+    },
+    {
+     "id": "com.hifi.music",
+     "name": "HiFi",
+     "version": "2.4.1"
+    },
+    {
+     "id": "com.kim.oraclelettres",
+     "name": "Oracle of the Hebrew Letters",
+     "version": "1.0.6"
+    },
+    {
+     "id": "com.mesmerverse.gantry",
+     "name": "Gantry",
+     "version": "1.25.7"
+    },
+    {
+     "id": "com.mounsokdara.video_player",
+     "name": "Video Player",
+     "version": "1.0.8"
+    },
+    {
+     "id": "com.myuverr.codecobo",
+     "name": "Codecobo",
+     "version": "0.7.1"
+    },
+    {
+     "id": "com.orbiscreen.android",
+     "name": "Orbiscreen",
+     "version": "0.54.0"
+    },
+    {
+     "id": "com.prateekmahendrakar.metadatawiper",
+     "name": "Metadata Wiper",
+     "version": "2.2.2"
+    },
+    {
+     "id": "com.samyak.neotube",
+     "name": "NeoTube",
+     "version": "1.0.5"
+    },
+    {
+     "id": "com.tzii.magicthemer",
+     "name": "Magic Themer",
+     "version": "0.9.1"
+    },
+    {
+     "id": "com.valghora.shrimpl",
+     "name": "Shrimpl",
+     "version": "1.7.1"
+    },
+    {
+     "id": "com.valhalla.thor",
+     "name": "Thor: App Manager & Freezer",
+     "version": "1.99.2"
+    },
+    {
+     "id": "com.wasimaster.wmchroma",
+     "name": "WM Color Picker",
+     "version": "0.1.1"
+    },
+    {
+     "id": "cool.jiyue.jiyue_mobile",
+     "name": "Jiyue Notes",
+     "version": "0.6.2"
+    },
+    {
+     "id": "de.gymmane.scanner",
+     "name": "GymMane Scanner",
+     "version": "2.2.2"
+    },
+    {
+     "id": "fi.nikosavola.sofabell.tv",
+     "name": "Sofabell for Android TV",
+     "version": "0.2.1"
+    },
+    {
+     "id": "io.github.massiveadam.massiveeq",
+     "name": "MassiveEQ",
+     "version": "0.2.2"
+    },
+    {
+     "id": "io.github.munzzyy.blot",
+     "name": "Blot",
+     "version": "0.9.5"
+    },
+    {
+     "id": "io.github.munzzyy.recourse",
+     "name": "Recourse",
+     "version": "0.1.1"
+    },
+    {
+     "id": "io.github.munzzyy.regimen",
+     "name": "Regimen",
+     "version": "1.5.0"
+    },
+    {
+     "id": "it.rfmariano.stet",
+     "name": "Stet",
+     "version": "1.2.0"
+    },
+    {
+     "id": "net.pixelpen.journal",
+     "name": "Autumn",
+     "version": "1.0.4"
+    },
+    {
+     "id": "org.foss.downmuxer",
+     "name": "Downmuxer",
+     "version": "1.5.4"
+    },
+    {
+     "id": "org.kost.nmap.android.networkmapper",
+     "name": "NetworkMapper",
+     "version": "2.2"
+    },
+    {
+     "id": "org.opentubex.app",
+     "name": "OpenTubeX",
+     "version": "0.39.2"
+    },
+    {
+     "id": "ru.glockapps.whereismymoney",
+     "name": "WhereIsMyMoney",
+     "version": "1.3.3"
+    },
+    {
+     "id": "win.razepunk.thefog",
+     "name": "The Fog",
+     "version": "1.0.29"
+    }
+   ],
+   "removed": [
+    {
+     "id": "app.cliphistory",
+     "name": "ClipHistory",
+     "version": "1.4.9"
+    },
+    {
+     "id": "com.Arturo254.opentune",
+     "name": "OpenTune",
+     "version": "3.0.5"
+    }
+   ],
+   "updated": [
+    {
+     "id": "ac.mdiq.Podcini.A",
+     "name": "Podcini.A - Extensible media instrument",
+     "from": "12.29.3",
+     "to": "12.29.4"
+    },
+    {
+     "id": "app.chompass",
+     "name": "Chompass - Calorie Tracker",
+     "from": "6.6.2",
+     "to": "6.7.0"
+    },
+    {
+     "id": "app.cleartray",
+     "name": "Trayzero: GTD Task Manager",
+     "from": "1.0.13",
+     "to": "1.0.14"
+    },
+    {
+     "id": "app.comaps.fdroid",
+     "name": "CoMaps - Hike, Bike, Drive Offline with Privacy",
+     "from": "2026.11.07-16-FDroid",
+     "to": "2026.12.27-9-FDroid"
+    },
+    {
+     "id": "app.gridlink",
+     "name": "Gridlink Mail",
+     "from": "2.1.14",
+     "to": "2.1.15"
+    },
+    {
+     "id": "app.klipino",
+     "name": "Klipino",
+     "from": "2.0.1",
+     "to": "2.1.0"
+    },
+    {
+     "id": "app.marmalade.tts",
+     "name": "Marmalade TTS",
+     "from": "2.0.0",
+     "to": "2.0.1"
+    },
+    {
+     "id": "app.notesr",
+     "name": "NoteSR - Encrypted Notes",
+     "from": "5.7.0",
+     "to": "5.7.1"
+    },
+    {
+     "id": "app.palimpsest",
+     "name": "Palimpsest",
+     "from": "0.6.0",
+     "to": "0.7.0"
+    },
+    {
+     "id": "app.parley",
+     "name": "Parley",
+     "from": "0.8.2",
+     "to": "0.11.0"
+    },
+    {
+     "id": "app.passwordstore.pando85",
+     "name": "Password Store (Passkey Edition)",
+     "from": "1.30.0",
+     "to": "1.30.1"
+    },
+    {
+     "id": "app.pwhs.universalinstaller",
+     "name": "Universal Installer",
+     "from": "2.3.3",
+     "to": "2.3.4"
+    },
+    {
+     "id": "app.smarttube.fdroid",
+     "name": "SmartTube F-Droid",
+     "from": "32.99",
+     "to": "33.07"
+    },
+    {
+     "id": "app.sterna",
+     "name": "Sterna Mail",
+     "from": "1.6.11",
+     "to": "1.6.12"
+    },
+    {
+     "id": "app.wocheneinkauf",
+     "name": "Wocheneinkauf",
+     "from": "0.0.8",
+     "to": "0.0.9"
+    },
+    {
+     "id": "app.zornslemma.mypricelog",
+     "name": "My Price Log",
+     "from": "0.3.4",
+     "to": "0.4"
+    },
+    {
+     "id": "arrowloop.halleluja.design",
+     "name": "ArrowLoop",
+     "from": "3.4.1",
+     "to": "3.5.0"
+    },
+    {
+     "id": "at.clavierhaus.claviertuner",
+     "name": "Clavier Tuner",
+     "from": "1.1.2",
+     "to": "1.1.3"
+    },
+    {
+     "id": "at.co.schwaerzler.maximilian.doit",
+     "name": "Do It",
+     "from": "1.7",
+     "to": "1.8"
+    },
+    {
+     "id": "at.tomtasche.reader",
+     "name": "OpenDocument Reader",
+     "from": "4.30.0",
+     "to": "4.31.0"
+    },
+    {
+     "id": "bombvault.halleluja.design",
+     "name": "BombVault",
+     "from": "10.9.6",
+     "to": "10.10.0"
+    },
+    {
+     "id": "br.com.jotdown",
+     "name": "Jotdown",
+     "from": "3.7.1-FOSS",
+     "to": "3.8.1-FOSS"
+    },
+    {
+     "id": "ca.ilianokokoro.umihi.music",
+     "name": "Umihi Music",
+     "from": "1.17.0-store",
+     "to": "1.17.1-store"
+    },
+    {
+     "id": "cash.p.terminal",
+     "name": "P.CASH Crypto Wallet",
+     "from": "2.4.269",
+     "to": "2.5.270"
+    },
+    {
+     "id": "cc.poppi.scripta",
+     "name": "Scripta",
+     "from": "1.3.3",
+     "to": "1.3.6"
+    },
+    {
+     "id": "cc.skysparkle.fogwave",
+     "name": "Fogwave",
+     "from": "1.2.0",
+     "to": "1.3.0"
+    },
+    {
+     "id": "cc.skysparkle.matewave",
+     "name": "Matewave: Offline Chess & AI",
+     "from": "2.1.0",
+     "to": "2.2.0"
+    },
+    {
+     "id": "ch.abertschi.adfree",
+     "name": "Ad-Free",
+     "from": "4.0",
+     "to": "4.1"
+    },
+    {
+     "id": "co.electriccoin.zcash.foss",
+     "name": "Zodl: Zcash Wallet",
+     "from": "3.24.0",
+     "to": "3.25.0"
+    },
+    {
+     "id": "codes.swistak.batterymonitor",
+     "name": "Battery Monitor",
+     "from": "2.2.1",
+     "to": "2.2.3"
+    },
+    {
+     "id": "com.Colota",
+     "name": "Colota - GPS Location Tracker",
+     "from": "1.23.0",
+     "to": "1.24.0"
+    },
+    {
+     "id": "com.StudyDesk.app",
+     "name": "StudyDesk",
+     "from": "2.0.1",
+     "to": "2.1.0"
+    },
+    {
+     "id": "com.activitymanager",
+     "name": "Activity Manager",
+     "from": "5.6.0",
+     "to": "5.6.1"
+    },
+    {
+     "id": "com.aeidolon.vaultexplorer",
+     "name": "Vault Explorer",
+     "from": "1.75.0",
+     "to": "1.80.0"
+    },
+    {
+     "id": "com.akylas.enforcedoze",
+     "name": "EnforceDoze",
+     "from": "1.10.9",
+     "to": "1.10.10"
+    },
+    {
+     "id": "com.anindra.messages",
+     "name": "Messages",
+     "from": "1.0.36",
+     "to": "1.0.39"
+    },
+    {
+     "id": "com.anshlabs.miles",
+     "name": "MILES",
+     "from": "1.1.7",
+     "to": "1.1.8"
+    },
+    {
+     "id": "com.ashkanrafiee.balance",
+     "name": "Balance",
+     "from": "1.27.0",
+     "to": "1.28.0"
+    },
+    {
+     "id": "com.ashkanrafiee.libresmsbackup",
+     "name": "Libre SMS Backup",
+     "from": "1.4.0",
+     "to": "1.5.0"
+    },
+    {
+     "id": "com.avstaim.listai",
+     "name": "Turn the Page",
+     "from": "1.10.0",
+     "to": "1.11.0"
+    },
+    {
+     "id": "com.beemasfincon.cyclicalarms",
+     "name": "Cyclic Alarms",
+     "from": "2.7",
+     "to": "2.9.2"
+    },
+    {
+     "id": "com.bringyour.network",
+     "name": "URnetwork",
+     "from": "2026.12.27",
+     "to": "2026.12.28"
+    },
+    {
+     "id": "com.brokenpip3.gymbro",
+     "name": "Gymbro",
+     "from": "0.5.4",
+     "to": "0.6.0"
+    },
+    {
+     "id": "com.cashpilot.android",
+     "name": "CashPilot Club",
+     "from": "1.4.0",
+     "to": "1.4.1"
+    },
+    {
+     "id": "com.cir0cuit.devtoys",
+     "name": "DevToys",
+     "from": "1.0.5",
+     "to": "1.0.6"
+    },
+    {
+     "id": "com.craigd.lmsmaterial.app",
+     "name": "Lyrion",
+     "from": "0.10.1",
+     "to": "0.11.0"
+    },
+    {
+     "id": "com.daniebeler.pfpixelix",
+     "name": "Pixelix",
+     "from": "5.2.2",
+     "to": "5.3.1"
+    },
+    {
+     "id": "com.deelabs.untisplus",
+     "name": "UntisPlus",
+     "from": "v2.0.0",
+     "to": "v2.0.1"
+    },
+    {
+     "id": "com.deepanjanxyz.notepad",
+     "name": "Elite Memo Pro",
+     "from": "1.3.0-alpha04",
+     "to": "1.3.0-beta01"
+    },
+    {
+     "id": "com.defang.launcher",
+     "name": "Defang",
+     "from": "0.1.27",
+     "to": "0.1.28"
+    },
+    {
+     "id": "com.dmouayad.my_quran",
+     "name": "My Quran - قرآني",
+     "from": "1.9.0",
+     "to": "1.10.0"
+    },
+    {
+     "id": "com.ekinao.desktopmascot",
+     "name": "Desktop Mascot",
+     "from": "1.0.1",
+     "to": "1.0.2"
+    },
+    {
+     "id": "com.evb.folderplayer",
+     "name": "EVB Folder Player",
+     "from": "0.5.1",
+     "to": "0.5.2"
+    },
+    {
+     "id": "com.fearmikey.camera",
+     "name": "Aspicio Camera",
+     "from": "1.5.0",
+     "to": "1.7.0"
+    },
+    {
+     "id": "com.filestech.sms",
+     "name": "SMS Tech",
+     "from": "1.35.0",
+     "to": "1.36.0"
+    },
+    {
+     "id": "com.fm619.paperphonelite",
+     "name": "PaperPhoneLite",
+     "from": "3.1.8",
+     "to": "3.2.0"
+    },
+    {
+     "id": "com.foobnix.pro.pdf.reader",
+     "name": "Librera Reader",
+     "from": "10.3.0-fdroid",
+     "to": "10.3.10-fdroid"
+    },
+    {
+     "id": "com.fr3ts0n.ecu.gui.androbd",
+     "name": "AndrOBD",
+     "from": "V3.0.2",
+     "to": "V3.0.4"
+    },
+    {
+     "id": "com.galaxyrio.gracelauncher",
+     "name": "Grace Launcher",
+     "from": "1.3.2",
+     "to": "1.4.0"
+    },
+    {
+     "id": "com.git.amarradi.leafpad",
+     "name": "Leafpad",
+     "from": "1.26",
+     "to": "1.27"
+    },
+    {
+     "id": "com.github.andreyasadchy.xtra",
+     "name": "Xtra",
+     "from": "2.61.1",
+     "to": "2.61.3"
+    },
+    {
+     "id": "com.helddertierwelt.mentalmath",
+     "name": "Mental Math",
+     "from": "31",
+     "to": "32"
+    },
+    {
+     "id": "com.idunnololz.summit.fdroid",
+     "name": "Summit for Lemmy and PieFed",
+     "from": "1.89.2-fdroid",
+     "to": "1.89.4-fdroid"
+    },
+    {
+     "id": "com.imgedt.app",
+     "name": "ImgEdt",
+     "from": "0.5.0",
+     "to": "0.6.0"
+    },
+    {
+     "id": "com.jemcik.jemrec",
+     "name": "JemRec",
+     "from": "1.27",
+     "to": "1.29.2"
+    },
+    {
+     "id": "com.jim.sharetocomputer",
+     "name": "Share To Computer",
+     "from": "1.1.4",
+     "to": "3.0.0"
+    },
+    {
+     "id": "com.juliencardoux.ratafuel",
+     "name": "Ratafuel",
+     "from": "1.15.29",
+     "to": "1.17.31"
+    },
+    {
+     "id": "com.kaz.midnight",
+     "name": "Midnight",
+     "from": "1.0.3",
+     "to": "1.1.0"
+    },
+    {
+     "id": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
+     "name": "Sumire Japanese Keyboard Lite F-Droid",
+     "from": "1.7.205-lite-fdroid",
+     "to": "1.7.211-lite-fdroid"
+    },
+    {
+     "id": "com.kinetica.keyboard",
+     "name": "Kinetica",
+     "from": "4.0.0",
+     "to": "4.1.0"
+    },
+    {
+     "id": "com.klee.sapio",
+     "name": "Sapio",
+     "from": "3.1.1",
+     "to": "3.1.2"
+    },
+    {
+     "id": "com.kompact",
+     "name": "Kompact - Image Editor",
+     "from": "2.2.6",
+     "to": "2.4.0"
+    },
+    {
+     "id": "com.lazydevs.wristotle",
+     "name": "Wristotle Companion",
+     "from": "1.24.2",
+     "to": "1.25.0"
+    },
+    {
+     "id": "com.lcdcode.moodcairns",
+     "name": "Mood Cairns",
+     "from": "1.3.1",
+     "to": "1.3.2"
+    },
+    {
+     "id": "com.leenhawk.gproxy.desktop",
+     "name": "GPROXY",
+     "from": "4.3.5",
+     "to": "4.4.1"
+    },
+    {
+     "id": "com.likhithpraveenk.storii",
+     "name": "Storii - audiobookshelf client",
+     "from": "0.14.3",
+     "to": "0.15.0"
+    },
+    {
+     "id": "com.limecore.nexus",
+     "name": "Nexus Command Center",
+     "from": "2.0.1",
+     "to": "2.1.0"
+    },
+    {
+     "id": "com.limecore.workouttracker",
+     "name": "LimeLog",
+     "from": "2.0.1",
+     "to": "2.1.0"
+    },
+    {
+     "id": "com.lorenzomarci.sosring",
+     "name": "SOS Ring",
+     "from": "2.28.1",
+     "to": "2.29.1"
+    },
+    {
+     "id": "com.m57.hermescontrol",
+     "name": "Hermes Mobile",
+     "from": "5.5.2",
+     "to": "5.6.0"
+    },
+    {
+     "id": "com.materializr.app",
+     "name": "Materializr",
+     "from": "1.8.1-beta.2",
+     "to": "1.8.1"
+    },
+    {
+     "id": "com.mediasave",
+     "name": "MediaSave",
+     "from": "1.35",
+     "to": "1.36"
+    },
+    {
+     "id": "com.meteocool",
+     "name": "Meteocool - Rain radar",
+     "from": "4.1.3",
+     "to": "4.1.4"
+    },
+    {
+     "id": "com.mkx.hrttracker",
+     "name": "Featherline: HRT Tracker",
+     "from": "1.4.2",
+     "to": "1.5.1"
+    },
+    {
+     "id": "com.mpx.player",
+     "name": "MPx Player",
+     "from": "2.9.4",
+     "to": "2.9.5"
+    },
+    {
+     "id": "com.mrl.pixiv",
+     "name": "PiPixiv",
+     "from": "2.9.2",
+     "to": "2.9.3"
+    },
+    {
+     "id": "com.mskd.flux",
+     "name": "Flux - Video Player & Library",
+     "from": "1.10.0",
+     "to": "1.10.1"
+    },
+    {
+     "id": "com.nemu.clashfest.clash.alpha",
+     "name": "ClashFest",
+     "from": "1.5.1.Alpha",
+     "to": "1.6.0.Alpha"
+    },
+    {
+     "id": "com.netshield.dns.psbdx",
+     "name": "NETShield DNS Resolver",
+     "from": "4.1.0",
+     "to": "4.2.0"
+    },
+    {
+     "id": "com.newoether.agora",
+     "name": "Agora",
+     "from": "2.4.1",
+     "to": "2.4.2"
+    },
+    {
+     "id": "com.nic.roam",
+     "name": "Roam: GPS Speedometer",
+     "from": "1.4.0",
+     "to": "1.5.0"
+    },
+    {
+     "id": "com.noorconnect.app",
+     "name": "Noor Connect",
+     "from": "2.7.1",
+     "to": "2.7.2"
+    },
+    {
+     "id": "com.odiousapps.z2mdash",
+     "name": "Z2M Dash",
+     "from": "0.0.162",
+     "to": "0.0.166"
+    },
+    {
+     "id": "com.pasich.encly",
+     "name": "Encly: Encrypted Offline Notes",
+     "from": "3.1.0",
+     "to": "3.2.0"
+    },
+    {
+     "id": "com.pennywiseai.tracker",
+     "name": "PennyWise: SMS Expense Tracker",
+     "from": "2.30.0",
+     "to": "2.30.1"
+    },
+    {
+     "id": "com.phyrexianarena.app",
+     "name": "21Life",
+     "from": "9.4.0",
+     "to": "9.4.1"
+    },
+    {
+     "id": "com.pierspad.betterlauncher",
+     "name": "BetterLauncher",
+     "from": "1.14.1",
+     "to": "1.15.2"
+    },
+    {
+     "id": "com.pleaseinconvenienceme.pim",
+     "name": "PIM: App Blocker & Screen Time",
+     "from": "1.8.6",
+     "to": "1.8.7"
+    },
+    {
+     "id": "com.porg.gugal",
+     "name": "Gugal",
+     "from": "0.9",
+     "to": "0.9.1"
+    },
+    {
+     "id": "com.powerje.nyan",
+     "name": "Nyan",
+     "from": "2.1.1",
+     "to": "2.2.0"
+    }
+   ]
+  },
+  {
    "time": "2026-12-30T20:44:01Z",
    "timestamp": 1798641694915,
    "counts": {
