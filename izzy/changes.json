@@ -2,6 +2,139 @@
  "source": "IzzyOnDroid",
  "entries": [
   {
+   "time": "2027-01-01T23:53:21Z",
+   "timestamp": 1798828985000,
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "updated": 20
+   },
+   "added": [],
+   "removed": [],
+   "updated": [
+    {
+     "id": "com.akylas.enforcedoze",
+     "name": "EnforceDoze",
+     "from": "1.10.10",
+     "to": "1.10.11"
+    },
+    {
+     "id": "com.anthonyla.paperize",
+     "name": "Paperize - A Wallpaper Changer",
+     "from": "4.3.1",
+     "to": "5.0.0"
+    },
+    {
+     "id": "com.appmindlab.nano",
+     "name": "neutriNote CE",
+     "from": "4.7.1",
+     "to": "4.7.2"
+    },
+    {
+     "id": "com.bintianqi.owndroid",
+     "name": "OwnDroid",
+     "from": "8.4.1",
+     "to": "8.5"
+    },
+    {
+     "id": "com.bl4ckswordsman.cerberustiles",
+     "name": "Cerberus Tiles",
+     "from": "0.5.4",
+     "to": "0.5.5"
+    },
+    {
+     "id": "com.darkrockstudios.apps.hammer.android",
+     "name": "Hammer",
+     "from": "4.1.0",
+     "to": "4.1.1"
+    },
+    {
+     "id": "com.demizo.daily_you",
+     "name": "Daily You",
+     "from": "3.13.0",
+     "to": "3.14.0"
+    },
+    {
+     "id": "com.github.warren_bank.exoplayer_airplay_receiver",
+     "name": "ExoAirPlayer",
+     "from": "003.15.04-23API",
+     "to": "003.16.00-24API"
+    },
+    {
+     "id": "com.hardbacknutter.nevertoomanybooks",
+     "name": "NeverTooManyBooks",
+     "from": "8.2.1",
+     "to": "8.3.0"
+    },
+    {
+     "id": "com.sidhant.periodictable",
+     "name": "Periodic Table",
+     "from": "1.0.5",
+     "to": "1.0.6"
+    },
+    {
+     "id": "de.ericz.worldclockv2",
+     "name": "World Clock v2",
+     "from": "1.14.1",
+     "to": "1.15.0"
+    },
+    {
+     "id": "dev.dettmer.simplenotes",
+     "name": "notedav (Simple Notes Sync)",
+     "from": "2.28.0",
+     "to": "2.28.1"
+    },
+    {
+     "id": "dev.robin.privacify",
+     "name": "Privacify",
+     "from": "2.9",
+     "to": "3.0"
+    },
+    {
+     "id": "eu.hxreborn.phdp",
+     "name": "Punch-hole Download Progress",
+     "from": "2.12.1",
+     "to": "2.12.2"
+    },
+    {
+     "id": "github.paroj.dsub2000",
+     "name": "DSub2000",
+     "from": "5.8.3",
+     "to": "5.9.0"
+    },
+    {
+     "id": "io.github.tiefseetauchner.tiefprompt",
+     "name": "TiefPrompt",
+     "from": "1.0.3",
+     "to": "2.0.0"
+    },
+    {
+     "id": "me.hackerchick.catima",
+     "name": "Catima — Loyalty Card Wallet",
+     "from": "2.46.1",
+     "to": "2.46.2"
+    },
+    {
+     "id": "uk.nktnet.webviewkiosk",
+     "name": "Webview Kiosk",
+     "from": "0.26.31",
+     "to": "0.26.32"
+    },
+    {
+     "id": "xtr.keymapper",
+     "name": "XtMapper",
+     "from": "3.0.0",
+     "to": "3.1.0"
+    },
+    {
+     "id": "yetzio.yetcalc",
+     "name": "yetCalc",
+     "from": "2.1.0",
+     "to": "2.2.1"
+    }
+   ]
+  },
+  {
    "time": "2027-01-01T02:40:50Z",
    "timestamp": 1798770750000,
    "counts": {
